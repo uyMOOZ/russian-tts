@@ -1,0 +1,38 @@
+{
+ "id": "u03-s13",
+ "text": "Это мой друг. Его зовут Виктор.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Это",
+   "offset_ms": 100,
+   "duration_ms": 403
+  },
+  {
+   "word": "мой",
+   "offset_ms": 503,
+   "duration_ms": 236
+  },
+  {
+   "word": "друг",
+   "offset_ms": 739,
+   "duration_ms": 556
+  },
+  {
+   "word": "Его",
+   "offset_ms": 2328,
+   "duration_ms": 514
+  },
+  {
+   "word": "зовут",
+   "offset_ms": 2842,
+   "duration_ms": 403
+  },
+  {
+   "word": "Виктор",
+   "offset_ms": 3244,
+   "duration_ms": 653
+  }
+ ]
+}

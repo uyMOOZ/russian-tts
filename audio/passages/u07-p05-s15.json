@@ -1,0 +1,33 @@
+{
+ "id": "u07-p05-s15",
+ "text": "Я был на Невском проспекте.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 389
+  },
+  {
+   "word": "был",
+   "offset_ms": 489,
+   "duration_ms": 208
+  },
+  {
+   "word": "на",
+   "offset_ms": 697,
+   "duration_ms": 167
+  },
+  {
+   "word": "Невском",
+   "offset_ms": 864,
+   "duration_ms": 472
+  },
+  {
+   "word": "проспекте",
+   "offset_ms": 1336,
+   "duration_ms": 806
+  }
+ ]
+}

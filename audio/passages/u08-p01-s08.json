@@ -1,0 +1,63 @@
+{
+ "id": "u08-p01-s08",
+ "text": "На востоке России самый крупный город — Владивосток, а на западе — Калининград.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "На",
+   "offset_ms": 100,
+   "duration_ms": 222
+  },
+  {
+   "word": "востоке",
+   "offset_ms": 322,
+   "duration_ms": 458
+  },
+  {
+   "word": "России",
+   "offset_ms": 781,
+   "duration_ms": 472
+  },
+  {
+   "word": "самый",
+   "offset_ms": 1253,
+   "duration_ms": 389
+  },
+  {
+   "word": "крупный",
+   "offset_ms": 1642,
+   "duration_ms": 389
+  },
+  {
+   "word": "город",
+   "offset_ms": 2031,
+   "duration_ms": 375
+  },
+  {
+   "word": "Владивосток",
+   "offset_ms": 2628,
+   "duration_ms": 889
+  },
+  {
+   "word": "а",
+   "offset_ms": 3836,
+   "duration_ms": 28
+  },
+  {
+   "word": "на",
+   "offset_ms": 3864,
+   "duration_ms": 125
+  },
+  {
+   "word": "западе",
+   "offset_ms": 3989,
+   "duration_ms": 528
+  },
+  {
+   "word": "Калининград",
+   "offset_ms": 4669,
+   "duration_ms": 958
+  }
+ ]
+}

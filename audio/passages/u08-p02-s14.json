@@ -1,0 +1,28 @@
+{
+ "id": "u08-p02-s14",
+ "text": "Очень люблю смотреть футбол.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Очень",
+   "offset_ms": 100,
+   "duration_ms": 444
+  },
+  {
+   "word": "люблю",
+   "offset_ms": 544,
+   "duration_ms": 389
+  },
+  {
+   "word": "смотреть",
+   "offset_ms": 933,
+   "duration_ms": 556
+  },
+  {
+   "word": "футбол",
+   "offset_ms": 1489,
+   "duration_ms": 611
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "u06-p01-s04",
+ "text": "Сейчас он изучает русский язык, математику и физику.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Сейчас",
+   "offset_ms": 100,
+   "duration_ms": 583
+  },
+  {
+   "word": "он",
+   "offset_ms": 683,
+   "duration_ms": 111
+  },
+  {
+   "word": "изучает",
+   "offset_ms": 794,
+   "duration_ms": 528
+  },
+  {
+   "word": "русский",
+   "offset_ms": 1322,
+   "duration_ms": 417
+  },
+  {
+   "word": "язык",
+   "offset_ms": 1739,
+   "duration_ms": 472
+  },
+  {
+   "word": "математику",
+   "offset_ms": 2406,
+   "duration_ms": 903
+  },
+  {
+   "word": "и",
+   "offset_ms": 3308,
+   "duration_ms": 153
+  },
+  {
+   "word": "физику",
+   "offset_ms": 3461,
+   "duration_ms": 722
+  }
+ ]
+}

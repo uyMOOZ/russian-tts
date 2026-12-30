@@ -1,0 +1,28 @@
+{
+ "id": "u05-p03-s06",
+ "text": "Они немного говорят по-французски.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Они",
+   "offset_ms": 100,
+   "duration_ms": 361
+  },
+  {
+   "word": "немного",
+   "offset_ms": 461,
+   "duration_ms": 528
+  },
+  {
+   "word": "говорят",
+   "offset_ms": 989,
+   "duration_ms": 500
+  },
+  {
+   "word": "по-французски",
+   "offset_ms": 1489,
+   "duration_ms": 1042
+  }
+ ]
+}

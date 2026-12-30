@@ -1,0 +1,53 @@
+{
+ "id": "u07-p04-s03",
+ "text": "А это его иностранные студенты Ахмед, Салех и Ибрагим.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "А",
+   "offset_ms": 100,
+   "duration_ms": 194
+  },
+  {
+   "word": "это",
+   "offset_ms": 294,
+   "duration_ms": 236
+  },
+  {
+   "word": "его",
+   "offset_ms": 531,
+   "duration_ms": 236
+  },
+  {
+   "word": "иностранные",
+   "offset_ms": 767,
+   "duration_ms": 653
+  },
+  {
+   "word": "студенты",
+   "offset_ms": 1419,
+   "duration_ms": 583
+  },
+  {
+   "word": "Ахмед",
+   "offset_ms": 2003,
+   "duration_ms": 528
+  },
+  {
+   "word": "Салех",
+   "offset_ms": 2739,
+   "duration_ms": 694
+  },
+  {
+   "word": "и",
+   "offset_ms": 3433,
+   "duration_ms": 222
+  },
+  {
+   "word": "Ибрагим",
+   "offset_ms": 3656,
+   "duration_ms": 639
+  }
+ ]
+}

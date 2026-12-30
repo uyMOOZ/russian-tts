@@ -1,0 +1,23 @@
+{
+ "id": "u04-s06",
+ "text": "Мы спрашиваем его.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Мы",
+   "offset_ms": 100,
+   "duration_ms": 292
+  },
+  {
+   "word": "спрашиваем",
+   "offset_ms": 392,
+   "duration_ms": 750
+  },
+  {
+   "word": "его",
+   "offset_ms": 1142,
+   "duration_ms": 431
+  }
+ ]
+}

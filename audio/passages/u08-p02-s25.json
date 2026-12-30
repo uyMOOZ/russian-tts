@@ -1,0 +1,23 @@
+{
+ "id": "u08-p02-s25",
+ "text": "Люблю реку Неву.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Люблю",
+   "offset_ms": 100,
+   "duration_ms": 583
+  },
+  {
+   "word": "реку",
+   "offset_ms": 683,
+   "duration_ms": 375
+  },
+  {
+   "word": "Неву",
+   "offset_ms": 1058,
+   "duration_ms": 458
+  }
+ ]
+}

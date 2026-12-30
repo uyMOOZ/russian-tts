@@ -1,0 +1,23 @@
+{
+ "id": "privet",
+ "text": "Привет! Как дела?",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Привет",
+   "offset_ms": 100,
+   "duration_ms": 806
+  },
+  {
+   "word": "Как",
+   "offset_ms": 1883,
+   "duration_ms": 333
+  },
+  {
+   "word": "дела",
+   "offset_ms": 2217,
+   "duration_ms": 528
+  }
+ ]
+}

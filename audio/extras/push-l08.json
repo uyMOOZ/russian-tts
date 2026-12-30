@@ -1,0 +1,33 @@
+{
+ "id": "push-l08",
+ "text": "Что пройдёт, то будет мило.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Что",
+   "offset_ms": 100,
+   "duration_ms": 347
+  },
+  {
+   "word": "пройдёт",
+   "offset_ms": 447,
+   "duration_ms": 681
+  },
+  {
+   "word": "то",
+   "offset_ms": 1267,
+   "duration_ms": 153
+  },
+  {
+   "word": "будет",
+   "offset_ms": 1419,
+   "duration_ms": 361
+  },
+  {
+   "word": "мило",
+   "offset_ms": 1781,
+   "duration_ms": 486
+  }
+ ]
+}

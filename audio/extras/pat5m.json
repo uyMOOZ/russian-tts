@@ -1,0 +1,13 @@
+{
+ "id": "pat5m",
+ "text": "айлович",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "айлович",
+   "offset_ms": 100,
+   "duration_ms": 958
+  }
+ ]
+}

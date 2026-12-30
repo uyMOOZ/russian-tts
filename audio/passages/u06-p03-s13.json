@@ -1,0 +1,28 @@
+{
+ "id": "u06-p03-s13",
+ "text": "Преподаватель часто исправляет его.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Преподаватель",
+   "offset_ms": 100,
+   "duration_ms": 875
+  },
+  {
+   "word": "часто",
+   "offset_ms": 975,
+   "duration_ms": 597
+  },
+  {
+   "word": "исправляет",
+   "offset_ms": 1572,
+   "duration_ms": 736
+  },
+  {
+   "word": "его",
+   "offset_ms": 2308,
+   "duration_ms": 361
+  }
+ ]
+}

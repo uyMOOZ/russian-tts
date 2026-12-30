@@ -1,0 +1,38 @@
+{
+ "id": "u03-p02-s06",
+ "text": "Сергей Петрович и Виктор Иванович — преподаватели.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Сергей",
+   "offset_ms": 100,
+   "duration_ms": 611
+  },
+  {
+   "word": "Петрович",
+   "offset_ms": 711,
+   "duration_ms": 639
+  },
+  {
+   "word": "и",
+   "offset_ms": 1350,
+   "duration_ms": 139
+  },
+  {
+   "word": "Виктор",
+   "offset_ms": 1489,
+   "duration_ms": 361
+  },
+  {
+   "word": "Иванович",
+   "offset_ms": 1850,
+   "duration_ms": 722
+  },
+  {
+   "word": "преподаватели",
+   "offset_ms": 2781,
+   "duration_ms": 1097
+  }
+ ]
+}

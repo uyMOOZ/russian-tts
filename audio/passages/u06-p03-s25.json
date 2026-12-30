@@ -1,0 +1,43 @@
+{
+ "id": "u06-p03-s25",
+ "text": "Я люблю смотреть телевизор и слушать радио.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 292
+  },
+  {
+   "word": "люблю",
+   "offset_ms": 392,
+   "duration_ms": 292
+  },
+  {
+   "word": "смотреть",
+   "offset_ms": 683,
+   "duration_ms": 472
+  },
+  {
+   "word": "телевизор",
+   "offset_ms": 1156,
+   "duration_ms": 653
+  },
+  {
+   "word": "и",
+   "offset_ms": 1808,
+   "duration_ms": 125
+  },
+  {
+   "word": "слушать",
+   "offset_ms": 1933,
+   "duration_ms": 500
+  },
+  {
+   "word": "радио",
+   "offset_ms": 2433,
+   "duration_ms": 681
+  }
+ ]
+}

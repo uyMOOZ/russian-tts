@@ -1,0 +1,23 @@
+{
+ "id": "govorit",
+ "text": "Я говорю по-русски.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 389
+  },
+  {
+   "word": "говорю",
+   "offset_ms": 489,
+   "duration_ms": 431
+  },
+  {
+   "word": "по-русски",
+   "offset_ms": 919,
+   "duration_ms": 819
+  }
+ ]
+}

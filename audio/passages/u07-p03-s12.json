@@ -1,0 +1,58 @@
+{
+ "id": "u07-p03-s12",
+ "text": "В шкафу находится наша одежда: шапка, шарфы, пальто, костюмы, рубашки.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "В",
+   "offset_ms": 100,
+   "duration_ms": 167
+  },
+  {
+   "word": "шкафу",
+   "offset_ms": 267,
+   "duration_ms": 403
+  },
+  {
+   "word": "находится",
+   "offset_ms": 669,
+   "duration_ms": 542
+  },
+  {
+   "word": "наша",
+   "offset_ms": 1211,
+   "duration_ms": 292
+  },
+  {
+   "word": "одежда",
+   "offset_ms": 1503,
+   "duration_ms": 528
+  },
+  {
+   "word": "шапка",
+   "offset_ms": 2156,
+   "duration_ms": 556
+  },
+  {
+   "word": "шарфы",
+   "offset_ms": 2850,
+   "duration_ms": 597
+  },
+  {
+   "word": "пальто",
+   "offset_ms": 3572,
+   "duration_ms": 556
+  },
+  {
+   "word": "костюмы",
+   "offset_ms": 4281,
+   "duration_ms": 681
+  },
+  {
+   "word": "рубашки",
+   "offset_ms": 5114,
+   "duration_ms": 750
+  }
+ ]
+}

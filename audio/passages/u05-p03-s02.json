@@ -1,0 +1,33 @@
+{
+ "id": "u05-p03-s02",
+ "text": "Он уже хорошо говорит по-русски.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Он",
+   "offset_ms": 100,
+   "duration_ms": 264
+  },
+  {
+   "word": "уже",
+   "offset_ms": 364,
+   "duration_ms": 236
+  },
+  {
+   "word": "хорошо",
+   "offset_ms": 600,
+   "duration_ms": 472
+  },
+  {
+   "word": "говорит",
+   "offset_ms": 1072,
+   "duration_ms": 458
+  },
+  {
+   "word": "по-русски",
+   "offset_ms": 1531,
+   "duration_ms": 764
+  }
+ ]
+}

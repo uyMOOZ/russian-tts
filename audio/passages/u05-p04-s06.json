@@ -1,0 +1,63 @@
+{
+ "id": "u05-p04-s06",
+ "text": "Он изучает русский язык только год, но уже хорошо понимает по-русски.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Он",
+   "offset_ms": 100,
+   "duration_ms": 264
+  },
+  {
+   "word": "изучает",
+   "offset_ms": 364,
+   "duration_ms": 528
+  },
+  {
+   "word": "русский",
+   "offset_ms": 892,
+   "duration_ms": 375
+  },
+  {
+   "word": "язык",
+   "offset_ms": 1267,
+   "duration_ms": 361
+  },
+  {
+   "word": "только",
+   "offset_ms": 1628,
+   "duration_ms": 347
+  },
+  {
+   "word": "год",
+   "offset_ms": 1975,
+   "duration_ms": 361
+  },
+  {
+   "word": "но",
+   "offset_ms": 2642,
+   "duration_ms": 222
+  },
+  {
+   "word": "уже",
+   "offset_ms": 2864,
+   "duration_ms": 236
+  },
+  {
+   "word": "хорошо",
+   "offset_ms": 3100,
+   "duration_ms": 458
+  },
+  {
+   "word": "понимает",
+   "offset_ms": 3558,
+   "duration_ms": 583
+  },
+  {
+   "word": "по-русски",
+   "offset_ms": 4142,
+   "duration_ms": 708
+  }
+ ]
+}

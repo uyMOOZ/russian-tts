@@ -1,0 +1,13 @@
+{
+ "id": "nk7d",
+ "text": "Оленька",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Оленька",
+   "offset_ms": 100,
+   "duration_ms": 861
+  }
+ ]
+}

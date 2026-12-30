@@ -1,0 +1,88 @@
+{
+ "id": "u06-p03-s23",
+ "text": "Он не играет в футбол, не поёт и не танцует, потому что он весь день учится.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Он",
+   "offset_ms": 100,
+   "duration_ms": 264
+  },
+  {
+   "word": "не",
+   "offset_ms": 364,
+   "duration_ms": 153
+  },
+  {
+   "word": "играет",
+   "offset_ms": 517,
+   "duration_ms": 403
+  },
+  {
+   "word": "в",
+   "offset_ms": 919,
+   "duration_ms": 28
+  },
+  {
+   "word": "футбол",
+   "offset_ms": 947,
+   "duration_ms": 556
+  },
+  {
+   "word": "не",
+   "offset_ms": 1656,
+   "duration_ms": 139
+  },
+  {
+   "word": "поёт",
+   "offset_ms": 1794,
+   "duration_ms": 417
+  },
+  {
+   "word": "и",
+   "offset_ms": 2211,
+   "duration_ms": 42
+  },
+  {
+   "word": "не",
+   "offset_ms": 2253,
+   "duration_ms": 83
+  },
+  {
+   "word": "танцует",
+   "offset_ms": 2336,
+   "duration_ms": 667
+  },
+  {
+   "word": "потому",
+   "offset_ms": 3142,
+   "duration_ms": 319
+  },
+  {
+   "word": "что",
+   "offset_ms": 3461,
+   "duration_ms": 194
+  },
+  {
+   "word": "он",
+   "offset_ms": 3656,
+   "duration_ms": 139
+  },
+  {
+   "word": "весь",
+   "offset_ms": 3794,
+   "duration_ms": 264
+  },
+  {
+   "word": "день",
+   "offset_ms": 4058,
+   "duration_ms": 250
+  },
+  {
+   "word": "учится",
+   "offset_ms": 4308,
+   "duration_ms": 722
+  }
+ ]
+}

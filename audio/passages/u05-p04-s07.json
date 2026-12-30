@@ -1,0 +1,108 @@
+{
+ "id": "u05-p04-s07",
+ "text": "Каждый день он пишет упражнения, учит слова и грамматику, читает, переводит и рассказывает тексты, слушает магнитофон и смотрит русские фильмы.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Каждый",
+   "offset_ms": 100,
+   "duration_ms": 458
+  },
+  {
+   "word": "день",
+   "offset_ms": 558,
+   "duration_ms": 264
+  },
+  {
+   "word": "он",
+   "offset_ms": 822,
+   "duration_ms": 139
+  },
+  {
+   "word": "пишет",
+   "offset_ms": 961,
+   "duration_ms": 333
+  },
+  {
+   "word": "упражнения",
+   "offset_ms": 1294,
+   "duration_ms": 792
+  },
+  {
+   "word": "учит",
+   "offset_ms": 2225,
+   "duration_ms": 292
+  },
+  {
+   "word": "слова",
+   "offset_ms": 2517,
+   "duration_ms": 389
+  },
+  {
+   "word": "и",
+   "offset_ms": 2906,
+   "duration_ms": 56
+  },
+  {
+   "word": "грамматику",
+   "offset_ms": 2961,
+   "duration_ms": 722
+  },
+  {
+   "word": "читает",
+   "offset_ms": 3919,
+   "duration_ms": 639
+  },
+  {
+   "word": "переводит",
+   "offset_ms": 4767,
+   "duration_ms": 639
+  },
+  {
+   "word": "и",
+   "offset_ms": 5406,
+   "duration_ms": 42
+  },
+  {
+   "word": "рассказывает",
+   "offset_ms": 5447,
+   "duration_ms": 639
+  },
+  {
+   "word": "тексты",
+   "offset_ms": 6086,
+   "duration_ms": 514
+  },
+  {
+   "word": "слушает",
+   "offset_ms": 6753,
+   "duration_ms": 500
+  },
+  {
+   "word": "магнитофон",
+   "offset_ms": 7253,
+   "duration_ms": 736
+  },
+  {
+   "word": "и",
+   "offset_ms": 7989,
+   "duration_ms": 125
+  },
+  {
+   "word": "смотрит",
+   "offset_ms": 8114,
+   "duration_ms": 500
+  },
+  {
+   "word": "русские",
+   "offset_ms": 8614,
+   "duration_ms": 444
+  },
+  {
+   "word": "фильмы",
+   "offset_ms": 9058,
+   "duration_ms": 569
+  }
+ ]
+}

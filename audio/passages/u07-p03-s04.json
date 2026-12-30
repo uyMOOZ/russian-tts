@@ -1,0 +1,23 @@
+{
+ "id": "u07-p03-s04",
+ "text": "Вот наша комната.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Вот",
+   "offset_ms": 100,
+   "duration_ms": 458
+  },
+  {
+   "word": "наша",
+   "offset_ms": 558,
+   "duration_ms": 361
+  },
+  {
+   "word": "комната",
+   "offset_ms": 919,
+   "duration_ms": 778
+  }
+ ]
+}

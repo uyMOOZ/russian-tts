@@ -1,0 +1,33 @@
+{
+ "id": "u01-s02",
+ "text": "Мама там, а папа тут.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Мама",
+   "offset_ms": 100,
+   "duration_ms": 472
+  },
+  {
+   "word": "там",
+   "offset_ms": 572,
+   "duration_ms": 347
+  },
+  {
+   "word": "а",
+   "offset_ms": 1072,
+   "duration_ms": 111
+  },
+  {
+   "word": "папа",
+   "offset_ms": 1183,
+   "duration_ms": 333
+  },
+  {
+   "word": "тут",
+   "offset_ms": 1517,
+   "duration_ms": 500
+  }
+ ]
+}

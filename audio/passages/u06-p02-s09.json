@@ -1,0 +1,43 @@
+{
+ "id": "u06-p02-s09",
+ "text": "Сейчас Денис изучает ещё и французский язык.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Сейчас",
+   "offset_ms": 100,
+   "duration_ms": 597
+  },
+  {
+   "word": "Денис",
+   "offset_ms": 697,
+   "duration_ms": 417
+  },
+  {
+   "word": "изучает",
+   "offset_ms": 1114,
+   "duration_ms": 528
+  },
+  {
+   "word": "ещё",
+   "offset_ms": 1642,
+   "duration_ms": 403
+  },
+  {
+   "word": "и",
+   "offset_ms": 2044,
+   "duration_ms": 125
+  },
+  {
+   "word": "французский",
+   "offset_ms": 2169,
+   "duration_ms": 667
+  },
+  {
+   "word": "язык",
+   "offset_ms": 2836,
+   "duration_ms": 583
+  }
+ ]
+}

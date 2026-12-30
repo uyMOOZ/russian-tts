@@ -1,0 +1,68 @@
+{
+ "id": "u05-p02-s08",
+ "text": "Мы хорошо её понимаем, потому что Елена Ивановна объясняет громко и медленно.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Мы",
+   "offset_ms": 100,
+   "duration_ms": 264
+  },
+  {
+   "word": "хорошо",
+   "offset_ms": 364,
+   "duration_ms": 444
+  },
+  {
+   "word": "её",
+   "offset_ms": 808,
+   "duration_ms": 208
+  },
+  {
+   "word": "понимаем",
+   "offset_ms": 1017,
+   "duration_ms": 611
+  },
+  {
+   "word": "потому",
+   "offset_ms": 1767,
+   "duration_ms": 333
+  },
+  {
+   "word": "что",
+   "offset_ms": 2100,
+   "duration_ms": 167
+  },
+  {
+   "word": "Елена",
+   "offset_ms": 2267,
+   "duration_ms": 417
+  },
+  {
+   "word": "Ивановна",
+   "offset_ms": 2683,
+   "duration_ms": 569
+  },
+  {
+   "word": "объясняет",
+   "offset_ms": 3253,
+   "duration_ms": 667
+  },
+  {
+   "word": "громко",
+   "offset_ms": 3919,
+   "duration_ms": 597
+  },
+  {
+   "word": "и",
+   "offset_ms": 4517,
+   "duration_ms": 111
+  },
+  {
+   "word": "медленно",
+   "offset_ms": 4628,
+   "duration_ms": 722
+  }
+ ]
+}

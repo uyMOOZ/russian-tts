@@ -1,0 +1,38 @@
+{
+ "id": "u07-s05",
+ "text": "Скажите, пожалуйста, где здесь станция метро?",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Скажите",
+   "offset_ms": 100,
+   "duration_ms": 806
+  },
+  {
+   "word": "пожалуйста",
+   "offset_ms": 1003,
+   "duration_ms": 736
+  },
+  {
+   "word": "где",
+   "offset_ms": 1878,
+   "duration_ms": 278
+  },
+  {
+   "word": "здесь",
+   "offset_ms": 2156,
+   "duration_ms": 319
+  },
+  {
+   "word": "станция",
+   "offset_ms": 2475,
+   "duration_ms": 611
+  },
+  {
+   "word": "метро",
+   "offset_ms": 3086,
+   "duration_ms": 486
+  }
+ ]
+}

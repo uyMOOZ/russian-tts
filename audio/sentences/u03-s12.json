@@ -1,0 +1,38 @@
+{
+ "id": "u03-s12",
+ "text": "Я очень рада. А кто это?",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 389
+  },
+  {
+   "word": "очень",
+   "offset_ms": 489,
+   "duration_ms": 361
+  },
+  {
+   "word": "рада",
+   "offset_ms": 850,
+   "duration_ms": 528
+  },
+  {
+   "word": "А",
+   "offset_ms": 2411,
+   "duration_ms": 208
+  },
+  {
+   "word": "кто",
+   "offset_ms": 2619,
+   "duration_ms": 306
+  },
+  {
+   "word": "это",
+   "offset_ms": 2925,
+   "duration_ms": 528
+  }
+ ]
+}

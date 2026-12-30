@@ -1,0 +1,18 @@
+{
+ "id": "pat1f",
+ "text": "овна, евна",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "овна",
+   "offset_ms": 100,
+   "duration_ms": 611
+  },
+  {
+   "word": "евна",
+   "offset_ms": 1086,
+   "duration_ms": 625
+  }
+ ]
+}

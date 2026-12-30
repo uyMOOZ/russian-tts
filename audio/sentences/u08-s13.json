@@ -1,0 +1,38 @@
+{
+ "id": "u08-s13",
+ "text": "Очень красивое здание. А где Адмиралтейство?",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Очень",
+   "offset_ms": 100,
+   "duration_ms": 472
+  },
+  {
+   "word": "красивое",
+   "offset_ms": 572,
+   "duration_ms": 667
+  },
+  {
+   "word": "здание",
+   "offset_ms": 1239,
+   "duration_ms": 861
+  },
+  {
+   "word": "А",
+   "offset_ms": 3133,
+   "duration_ms": 222
+  },
+  {
+   "word": "где",
+   "offset_ms": 3356,
+   "duration_ms": 361
+  },
+  {
+   "word": "Адмиралтейство",
+   "offset_ms": 3717,
+   "duration_ms": 1236
+  }
+ ]
+}

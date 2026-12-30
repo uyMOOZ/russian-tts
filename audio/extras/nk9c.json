@@ -1,0 +1,13 @@
+{
+ "id": "nk9c",
+ "text": "Андрюшка",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Андрюшка",
+   "offset_ms": 100,
+   "duration_ms": 986
+  }
+ ]
+}

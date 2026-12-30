@@ -1,0 +1,23 @@
+{
+ "id": "u05-s06",
+ "text": "Она читает газету.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Она",
+   "offset_ms": 100,
+   "duration_ms": 403
+  },
+  {
+   "word": "читает",
+   "offset_ms": 503,
+   "duration_ms": 514
+  },
+  {
+   "word": "газету",
+   "offset_ms": 1017,
+   "duration_ms": 694
+  }
+ ]
+}

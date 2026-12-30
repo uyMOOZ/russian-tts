@@ -1,0 +1,13 @@
+{
+ "id": "push-v02",
+ "text": "печалиться",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "печалиться",
+   "offset_ms": 100,
+   "duration_ms": 1056
+  }
+ ]
+}

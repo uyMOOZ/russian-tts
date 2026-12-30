@@ -1,0 +1,38 @@
+{
+ "id": "u05-p02-s09",
+ "text": "Потом она спрашивает, а мы отвечаем.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Потом",
+   "offset_ms": 100,
+   "duration_ms": 431
+  },
+  {
+   "word": "она",
+   "offset_ms": 531,
+   "duration_ms": 167
+  },
+  {
+   "word": "спрашивает",
+   "offset_ms": 697,
+   "duration_ms": 792
+  },
+  {
+   "word": "а",
+   "offset_ms": 1628,
+   "duration_ms": 97
+  },
+  {
+   "word": "мы",
+   "offset_ms": 1725,
+   "duration_ms": 167
+  },
+  {
+   "word": "отвечаем",
+   "offset_ms": 1892,
+   "duration_ms": 792
+  }
+ ]
+}

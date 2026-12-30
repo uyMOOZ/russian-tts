@@ -1,0 +1,38 @@
+{
+ "id": "u03-s03",
+ "text": "Как твоё имя? — Моё имя Анна.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Как",
+   "offset_ms": 100,
+   "duration_ms": 306
+  },
+  {
+   "word": "твоё",
+   "offset_ms": 406,
+   "duration_ms": 417
+  },
+  {
+   "word": "имя",
+   "offset_ms": 822,
+   "duration_ms": 694
+  },
+  {
+   "word": "Моё",
+   "offset_ms": 2550,
+   "duration_ms": 569
+  },
+  {
+   "word": "имя",
+   "offset_ms": 3119,
+   "duration_ms": 444
+  },
+  {
+   "word": "Анна",
+   "offset_ms": 3564,
+   "duration_ms": 694
+  }
+ ]
+}

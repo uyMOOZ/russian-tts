@@ -1,0 +1,38 @@
+{
+ "id": "u02-s16",
+ "text": "Как тебя зовут? — Меня зовут Аня.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Как",
+   "offset_ms": 100,
+   "duration_ms": 319
+  },
+  {
+   "word": "тебя",
+   "offset_ms": 419,
+   "duration_ms": 319
+  },
+  {
+   "word": "зовут",
+   "offset_ms": 739,
+   "duration_ms": 667
+  },
+  {
+   "word": "Меня",
+   "offset_ms": 2397,
+   "duration_ms": 514
+  },
+  {
+   "word": "зовут",
+   "offset_ms": 2911,
+   "duration_ms": 417
+  },
+  {
+   "word": "Аня",
+   "offset_ms": 3328,
+   "duration_ms": 556
+  }
+ ]
+}

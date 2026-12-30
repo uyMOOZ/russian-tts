@@ -1,0 +1,73 @@
+{
+ "id": "u07-p04-s06",
+ "text": "Каждый день они учат слова и грамматику, читают и рассказывают тексты, пишут упражнения.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Каждый",
+   "offset_ms": 100,
+   "duration_ms": 472
+  },
+  {
+   "word": "день",
+   "offset_ms": 572,
+   "duration_ms": 264
+  },
+  {
+   "word": "они",
+   "offset_ms": 836,
+   "duration_ms": 333
+  },
+  {
+   "word": "учат",
+   "offset_ms": 1169,
+   "duration_ms": 319
+  },
+  {
+   "word": "слова",
+   "offset_ms": 1489,
+   "duration_ms": 431
+  },
+  {
+   "word": "и",
+   "offset_ms": 1919,
+   "duration_ms": 69
+  },
+  {
+   "word": "грамматику",
+   "offset_ms": 1989,
+   "duration_ms": 708
+  },
+  {
+   "word": "читают",
+   "offset_ms": 2850,
+   "duration_ms": 528
+  },
+  {
+   "word": "и",
+   "offset_ms": 3378,
+   "duration_ms": 42
+  },
+  {
+   "word": "рассказывают",
+   "offset_ms": 3419,
+   "duration_ms": 653
+  },
+  {
+   "word": "тексты",
+   "offset_ms": 4072,
+   "duration_ms": 528
+  },
+  {
+   "word": "пишут",
+   "offset_ms": 4753,
+   "duration_ms": 361
+  },
+  {
+   "word": "упражнения",
+   "offset_ms": 5114,
+   "duration_ms": 1028
+  }
+ ]
+}

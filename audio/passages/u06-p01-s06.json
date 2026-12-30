@@ -1,0 +1,53 @@
+{
+ "id": "u06-p01-s06",
+ "text": "Он хорошо играет в футбол, хорошо поёт и танцует.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Он",
+   "offset_ms": 100,
+   "duration_ms": 264
+  },
+  {
+   "word": "хорошо",
+   "offset_ms": 364,
+   "duration_ms": 472
+  },
+  {
+   "word": "играет",
+   "offset_ms": 836,
+   "duration_ms": 403
+  },
+  {
+   "word": "в",
+   "offset_ms": 1239,
+   "duration_ms": 28
+  },
+  {
+   "word": "футбол",
+   "offset_ms": 1267,
+   "duration_ms": 528
+  },
+  {
+   "word": "хорошо",
+   "offset_ms": 1947,
+   "duration_ms": 458
+  },
+  {
+   "word": "поёт",
+   "offset_ms": 2406,
+   "duration_ms": 597
+  },
+  {
+   "word": "и",
+   "offset_ms": 3003,
+   "duration_ms": 83
+  },
+  {
+   "word": "танцует",
+   "offset_ms": 3086,
+   "duration_ms": 778
+  }
+ ]
+}

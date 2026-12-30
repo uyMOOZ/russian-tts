@@ -1,0 +1,23 @@
+{
+ "id": "kniga",
+ "text": "Это интересная книга.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Это",
+   "offset_ms": 100,
+   "duration_ms": 486
+  },
+  {
+   "word": "интересная",
+   "offset_ms": 586,
+   "duration_ms": 778
+  },
+  {
+   "word": "книга",
+   "offset_ms": 1364,
+   "duration_ms": 597
+  }
+ ]
+}

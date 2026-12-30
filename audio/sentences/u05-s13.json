@@ -1,0 +1,28 @@
+{
+ "id": "u05-s13",
+ "text": "Скажите, пожалуйста, когда перерыв?",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Скажите",
+   "offset_ms": 100,
+   "duration_ms": 833
+  },
+  {
+   "word": "пожалуйста",
+   "offset_ms": 1031,
+   "duration_ms": 806
+  },
+  {
+   "word": "когда",
+   "offset_ms": 1975,
+   "duration_ms": 375
+  },
+  {
+   "word": "перерыв",
+   "offset_ms": 2350,
+   "duration_ms": 694
+  }
+ ]
+}

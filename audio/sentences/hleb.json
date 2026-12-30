@@ -1,0 +1,23 @@
+{
+ "id": "hleb",
+ "text": "Купи, пожалуйста, хлеб.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Купи",
+   "offset_ms": 100,
+   "duration_ms": 583
+  },
+  {
+   "word": "пожалуйста",
+   "offset_ms": 767,
+   "duration_ms": 847
+  },
+  {
+   "word": "хлеб",
+   "offset_ms": 1753,
+   "duration_ms": 653
+  }
+ ]
+}

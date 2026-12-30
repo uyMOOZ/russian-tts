@@ -1,0 +1,63 @@
+{
+ "id": "u07-p03-s08",
+ "text": "Справа на стене висит полка, а на полке стоят наши учебники.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Справа",
+   "offset_ms": 100,
+   "duration_ms": 514
+  },
+  {
+   "word": "на",
+   "offset_ms": 614,
+   "duration_ms": 97
+  },
+  {
+   "word": "стене",
+   "offset_ms": 711,
+   "duration_ms": 361
+  },
+  {
+   "word": "висит",
+   "offset_ms": 1072,
+   "duration_ms": 375
+  },
+  {
+   "word": "полка",
+   "offset_ms": 1447,
+   "duration_ms": 528
+  },
+  {
+   "word": "а",
+   "offset_ms": 2128,
+   "duration_ms": 139
+  },
+  {
+   "word": "на",
+   "offset_ms": 2267,
+   "duration_ms": 125
+  },
+  {
+   "word": "полке",
+   "offset_ms": 2392,
+   "duration_ms": 375
+  },
+  {
+   "word": "стоят",
+   "offset_ms": 2767,
+   "duration_ms": 528
+  },
+  {
+   "word": "наши",
+   "offset_ms": 3294,
+   "duration_ms": 347
+  },
+  {
+   "word": "учебники",
+   "offset_ms": 3642,
+   "duration_ms": 806
+  }
+ ]
+}

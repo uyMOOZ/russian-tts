@@ -1,0 +1,38 @@
+{
+ "id": "u06-s03",
+ "text": "Костя — интересный человек. Он интересно пишет.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Костя",
+   "offset_ms": 100,
+   "duration_ms": 653
+  },
+  {
+   "word": "интересный",
+   "offset_ms": 1031,
+   "duration_ms": 722
+  },
+  {
+   "word": "человек",
+   "offset_ms": 1753,
+   "duration_ms": 792
+  },
+  {
+   "word": "Он",
+   "offset_ms": 3494,
+   "duration_ms": 292
+  },
+  {
+   "word": "интересно",
+   "offset_ms": 3786,
+   "duration_ms": 653
+  },
+  {
+   "word": "пишет",
+   "offset_ms": 4439,
+   "duration_ms": 681
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "u08-p02-s02",
+ "text": "Я работаю в Интернете.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 292
+  },
+  {
+   "word": "работаю",
+   "offset_ms": 392,
+   "duration_ms": 556
+  },
+  {
+   "word": "в",
+   "offset_ms": 947,
+   "duration_ms": 56
+  },
+  {
+   "word": "Интернете",
+   "offset_ms": 1003,
+   "duration_ms": 875
+  }
+ ]
+}

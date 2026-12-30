@@ -1,0 +1,18 @@
+{
+ "id": "pat1m",
+ "text": "ович, евич",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "ович",
+   "offset_ms": 100,
+   "duration_ms": 694
+  },
+  {
+   "word": "евич",
+   "offset_ms": 1072,
+   "duration_ms": 708
+  }
+ ]
+}

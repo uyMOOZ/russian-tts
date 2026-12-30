@@ -1,0 +1,38 @@
+{
+ "id": "pat3e",
+ "text": "Сергей, Сергеевич, Сергеевна. Андрей, Андреевич, Андреевна",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Сергей",
+   "offset_ms": 100,
+   "duration_ms": 764
+  },
+  {
+   "word": "Сергеевич",
+   "offset_ms": 1031,
+   "duration_ms": 972
+  },
+  {
+   "word": "Сергеевна",
+   "offset_ms": 2197,
+   "duration_ms": 889
+  },
+  {
+   "word": "Андрей",
+   "offset_ms": 4106,
+   "duration_ms": 681
+  },
+  {
+   "word": "Андреевич",
+   "offset_ms": 5078,
+   "duration_ms": 889
+  },
+  {
+   "word": "Андреевна",
+   "offset_ms": 6217,
+   "duration_ms": 764
+  }
+ ]
+}

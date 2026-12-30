@@ -1,0 +1,48 @@
+{
+ "id": "u05-p01-s04",
+ "text": "Он пишет упражнение, проверяет его и исправляет ошибки.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Он",
+   "offset_ms": 100,
+   "duration_ms": 306
+  },
+  {
+   "word": "пишет",
+   "offset_ms": 406,
+   "duration_ms": 347
+  },
+  {
+   "word": "упражнение",
+   "offset_ms": 753,
+   "duration_ms": 819
+  },
+  {
+   "word": "проверяет",
+   "offset_ms": 1892,
+   "duration_ms": 542
+  },
+  {
+   "word": "его",
+   "offset_ms": 2433,
+   "duration_ms": 306
+  },
+  {
+   "word": "и",
+   "offset_ms": 2739,
+   "duration_ms": 167
+  },
+  {
+   "word": "исправляет",
+   "offset_ms": 2906,
+   "duration_ms": 625
+  },
+  {
+   "word": "ошибки",
+   "offset_ms": 3531,
+   "duration_ms": 722
+  }
+ ]
+}

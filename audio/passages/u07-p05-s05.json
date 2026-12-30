@@ -1,0 +1,68 @@
+{
+ "id": "u07-p05-s05",
+ "text": "Сейчас я живу в Петербурге и учусь в университете на подготовительном курсе.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Сейчас",
+   "offset_ms": 100,
+   "duration_ms": 569
+  },
+  {
+   "word": "я",
+   "offset_ms": 669,
+   "duration_ms": 111
+  },
+  {
+   "word": "живу",
+   "offset_ms": 781,
+   "duration_ms": 264
+  },
+  {
+   "word": "в",
+   "offset_ms": 1044,
+   "duration_ms": 69
+  },
+  {
+   "word": "Петербурге",
+   "offset_ms": 1114,
+   "duration_ms": 792
+  },
+  {
+   "word": "и",
+   "offset_ms": 1906,
+   "duration_ms": 139
+  },
+  {
+   "word": "учусь",
+   "offset_ms": 2044,
+   "duration_ms": 347
+  },
+  {
+   "word": "в",
+   "offset_ms": 2392,
+   "duration_ms": 56
+  },
+  {
+   "word": "университете",
+   "offset_ms": 2447,
+   "duration_ms": 792
+  },
+  {
+   "word": "на",
+   "offset_ms": 3239,
+   "duration_ms": 111
+  },
+  {
+   "word": "подготовительном",
+   "offset_ms": 3350,
+   "duration_ms": 861
+  },
+  {
+   "word": "курсе",
+   "offset_ms": 4211,
+   "duration_ms": 556
+  }
+ ]
+}

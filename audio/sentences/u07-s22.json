@@ -1,0 +1,73 @@
+{
+ "id": "u07-s22",
+ "text": "Где они работали раньше? — Отец работал в метро, а мать работала на почте.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Где",
+   "offset_ms": 100,
+   "duration_ms": 417
+  },
+  {
+   "word": "они",
+   "offset_ms": 517,
+   "duration_ms": 222
+  },
+  {
+   "word": "работали",
+   "offset_ms": 739,
+   "duration_ms": 556
+  },
+  {
+   "word": "раньше",
+   "offset_ms": 1294,
+   "duration_ms": 611
+  },
+  {
+   "word": "Отец",
+   "offset_ms": 2939,
+   "duration_ms": 514
+  },
+  {
+   "word": "работал",
+   "offset_ms": 3453,
+   "duration_ms": 472
+  },
+  {
+   "word": "в",
+   "offset_ms": 3925,
+   "duration_ms": 42
+  },
+  {
+   "word": "метро",
+   "offset_ms": 3967,
+   "duration_ms": 444
+  },
+  {
+   "word": "а",
+   "offset_ms": 4564,
+   "duration_ms": 167
+  },
+  {
+   "word": "мать",
+   "offset_ms": 4731,
+   "duration_ms": 264
+  },
+  {
+   "word": "работала",
+   "offset_ms": 4994,
+   "duration_ms": 514
+  },
+  {
+   "word": "на",
+   "offset_ms": 5508,
+   "duration_ms": 125
+  },
+  {
+   "word": "почте",
+   "offset_ms": 5633,
+   "duration_ms": 639
+  }
+ ]
+}

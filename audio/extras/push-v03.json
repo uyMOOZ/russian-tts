@@ -1,0 +1,13 @@
+{
+ "id": "push-v03",
+ "text": "сердиться",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "сердиться",
+   "offset_ms": 100,
+   "duration_ms": 1083
+  }
+ ]
+}

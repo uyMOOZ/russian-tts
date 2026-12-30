@@ -1,0 +1,18 @@
+{
+ "id": "kat-v04",
+ "text": "плыть, поплыть",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "плыть",
+   "offset_ms": 100,
+   "duration_ms": 625
+  },
+  {
+   "word": "поплыть",
+   "offset_ms": 933,
+   "duration_ms": 764
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "u06-p03-s26",
+ "text": "Я люблю читать книги и играть в футбол.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 306
+  },
+  {
+   "word": "люблю",
+   "offset_ms": 406,
+   "duration_ms": 361
+  },
+  {
+   "word": "читать",
+   "offset_ms": 767,
+   "duration_ms": 417
+  },
+  {
+   "word": "книги",
+   "offset_ms": 1183,
+   "duration_ms": 556
+  },
+  {
+   "word": "и",
+   "offset_ms": 1739,
+   "duration_ms": 181
+  },
+  {
+   "word": "играть",
+   "offset_ms": 1919,
+   "duration_ms": 417
+  },
+  {
+   "word": "в",
+   "offset_ms": 2336,
+   "duration_ms": 28
+  },
+  {
+   "word": "футбол",
+   "offset_ms": 2364,
+   "duration_ms": 653
+  }
+ ]
+}

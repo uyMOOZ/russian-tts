@@ -1,0 +1,18 @@
+{
+ "id": "name-term",
+ "text": "Краткая форма.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Краткая",
+   "offset_ms": 100,
+   "duration_ms": 639
+  },
+  {
+   "word": "форма",
+   "offset_ms": 739,
+   "duration_ms": 653
+  }
+ ]
+}

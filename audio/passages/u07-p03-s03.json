@@ -1,0 +1,63 @@
+{
+ "id": "u07-p03-s03",
+ "text": "Наше общежитие находится на улице Шевченко в доме номер двадцать пять.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Наше",
+   "offset_ms": 100,
+   "duration_ms": 431
+  },
+  {
+   "word": "общежитие",
+   "offset_ms": 531,
+   "duration_ms": 625
+  },
+  {
+   "word": "находится",
+   "offset_ms": 1156,
+   "duration_ms": 528
+  },
+  {
+   "word": "на",
+   "offset_ms": 1683,
+   "duration_ms": 153
+  },
+  {
+   "word": "улице",
+   "offset_ms": 1836,
+   "duration_ms": 306
+  },
+  {
+   "word": "Шевченко",
+   "offset_ms": 2142,
+   "duration_ms": 611
+  },
+  {
+   "word": "в",
+   "offset_ms": 2753,
+   "duration_ms": 69
+  },
+  {
+   "word": "доме",
+   "offset_ms": 2822,
+   "duration_ms": 306
+  },
+  {
+   "word": "номер",
+   "offset_ms": 3128,
+   "duration_ms": 375
+  },
+  {
+   "word": "двадцать",
+   "offset_ms": 3503,
+   "duration_ms": 472
+  },
+  {
+   "word": "пять",
+   "offset_ms": 3975,
+   "duration_ms": 500
+  }
+ ]
+}

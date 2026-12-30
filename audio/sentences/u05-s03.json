@@ -1,0 +1,43 @@
+{
+ "id": "u05-s03",
+ "text": "Роман пишет упражнение, а потом проверяет его.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Роман",
+   "offset_ms": 100,
+   "duration_ms": 569
+  },
+  {
+   "word": "пишет",
+   "offset_ms": 669,
+   "duration_ms": 361
+  },
+  {
+   "word": "упражнение",
+   "offset_ms": 1031,
+   "duration_ms": 833
+  },
+  {
+   "word": "а",
+   "offset_ms": 2128,
+   "duration_ms": 153
+  },
+  {
+   "word": "потом",
+   "offset_ms": 2281,
+   "duration_ms": 389
+  },
+  {
+   "word": "проверяет",
+   "offset_ms": 2669,
+   "duration_ms": 556
+  },
+  {
+   "word": "его",
+   "offset_ms": 3225,
+   "duration_ms": 347
+  }
+ ]
+}

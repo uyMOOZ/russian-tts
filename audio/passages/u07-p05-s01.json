@@ -1,0 +1,23 @@
+{
+ "id": "u07-p05-s01",
+ "text": "Меня зовут Шакиб.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Меня",
+   "offset_ms": 100,
+   "duration_ms": 528
+  },
+  {
+   "word": "зовут",
+   "offset_ms": 628,
+   "duration_ms": 417
+  },
+  {
+   "word": "Шакиб",
+   "offset_ms": 1044,
+   "duration_ms": 778
+  }
+ ]
+}

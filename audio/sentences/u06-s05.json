@@ -1,0 +1,28 @@
+{
+ "id": "u06-s05",
+ "text": "Денис хочет читать по-французски.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Денис",
+   "offset_ms": 100,
+   "duration_ms": 583
+  },
+  {
+   "word": "хочет",
+   "offset_ms": 683,
+   "duration_ms": 361
+  },
+  {
+   "word": "читать",
+   "offset_ms": 1044,
+   "duration_ms": 500
+  },
+  {
+   "word": "по-французски",
+   "offset_ms": 1544,
+   "duration_ms": 1042
+  }
+ ]
+}

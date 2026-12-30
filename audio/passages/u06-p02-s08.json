@@ -1,0 +1,38 @@
+{
+ "id": "u06-p02-s08",
+ "text": "Его любимый английский писатель — Вильям Шекспир.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Его",
+   "offset_ms": 100,
+   "duration_ms": 431
+  },
+  {
+   "word": "любимый",
+   "offset_ms": 531,
+   "duration_ms": 514
+  },
+  {
+   "word": "английский",
+   "offset_ms": 1044,
+   "duration_ms": 639
+  },
+  {
+   "word": "писатель",
+   "offset_ms": 1683,
+   "duration_ms": 625
+  },
+  {
+   "word": "Вильям",
+   "offset_ms": 2461,
+   "duration_ms": 403
+  },
+  {
+   "word": "Шекспир",
+   "offset_ms": 2864,
+   "duration_ms": 736
+  }
+ ]
+}

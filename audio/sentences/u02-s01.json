@@ -1,0 +1,23 @@
+{
+ "id": "u02-s01",
+ "text": "Как вас зовут?",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Как",
+   "offset_ms": 100,
+   "duration_ms": 306
+  },
+  {
+   "word": "вас",
+   "offset_ms": 406,
+   "duration_ms": 236
+  },
+  {
+   "word": "зовут",
+   "offset_ms": 642,
+   "duration_ms": 722
+  }
+ ]
+}

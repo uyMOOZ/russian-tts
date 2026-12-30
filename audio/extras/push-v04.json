@@ -1,0 +1,18 @@
+{
+ "id": "push-v04",
+ "text": "смириться, смиряться",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "смириться",
+   "offset_ms": 100,
+   "duration_ms": 931
+  },
+  {
+   "word": "смиряться",
+   "offset_ms": 1183,
+   "duration_ms": 944
+  }
+ ]
+}

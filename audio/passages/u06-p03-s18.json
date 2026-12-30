@@ -1,0 +1,38 @@
+{
+ "id": "u06-p03-s18",
+ "text": "Мой друг Саша — очень серьёзный человек.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Мой",
+   "offset_ms": 100,
+   "duration_ms": 375
+  },
+  {
+   "word": "друг",
+   "offset_ms": 475,
+   "duration_ms": 222
+  },
+  {
+   "word": "Саша",
+   "offset_ms": 697,
+   "duration_ms": 569
+  },
+  {
+   "word": "очень",
+   "offset_ms": 1406,
+   "duration_ms": 403
+  },
+  {
+   "word": "серьёзный",
+   "offset_ms": 1808,
+   "duration_ms": 611
+  },
+  {
+   "word": "человек",
+   "offset_ms": 2419,
+   "duration_ms": 736
+  }
+ ]
+}

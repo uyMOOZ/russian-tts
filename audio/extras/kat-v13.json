@@ -1,0 +1,13 @@
+{
+ "id": "kat-v13",
+ "text": "орёл",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "орёл",
+   "offset_ms": 100,
+   "duration_ms": 667
+  }
+ ]
+}

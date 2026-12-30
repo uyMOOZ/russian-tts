@@ -1,0 +1,13 @@
+{
+ "id": "reg2",
+ "text": "Нейтрально-официальные",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Нейтрально-официальные",
+   "offset_ms": 100,
+   "duration_ms": 2028
+  }
+ ]
+}

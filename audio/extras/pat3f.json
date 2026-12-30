@@ -1,0 +1,18 @@
+{
+ "id": "pat3f",
+ "text": "евна, ична",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "евна",
+   "offset_ms": 100,
+   "duration_ms": 750
+  },
+  {
+   "word": "ична",
+   "offset_ms": 1114,
+   "duration_ms": 722
+  }
+ ]
+}

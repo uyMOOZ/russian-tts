@@ -1,0 +1,38 @@
+{
+ "id": "u06-p02-s03",
+ "text": "Он изучает английский язык и литературу.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Он",
+   "offset_ms": 100,
+   "duration_ms": 264
+  },
+  {
+   "word": "изучает",
+   "offset_ms": 364,
+   "duration_ms": 625
+  },
+  {
+   "word": "английский",
+   "offset_ms": 989,
+   "duration_ms": 583
+  },
+  {
+   "word": "язык",
+   "offset_ms": 1572,
+   "duration_ms": 569
+  },
+  {
+   "word": "и",
+   "offset_ms": 2142,
+   "duration_ms": 97
+  },
+  {
+   "word": "литературу",
+   "offset_ms": 2239,
+   "duration_ms": 819
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "u07-p05-s17",
+ "text": "Я был в магазине «Гостиный двор».",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 347
+  },
+  {
+   "word": "был",
+   "offset_ms": 447,
+   "duration_ms": 194
+  },
+  {
+   "word": "в",
+   "offset_ms": 642,
+   "duration_ms": 42
+  },
+  {
+   "word": "магазине",
+   "offset_ms": 683,
+   "duration_ms": 681
+  },
+  {
+   "word": "Гостиный",
+   "offset_ms": 1517,
+   "duration_ms": 569
+  },
+  {
+   "word": "двор",
+   "offset_ms": 2086,
+   "duration_ms": 472
+  }
+ ]
+}

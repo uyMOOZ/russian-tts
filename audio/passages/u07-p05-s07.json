@@ -1,0 +1,43 @@
+{
+ "id": "u07-p05-s07",
+ "text": "Я много говорю, читаю и пишу по-русски.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 319
+  },
+  {
+   "word": "много",
+   "offset_ms": 419,
+   "duration_ms": 389
+  },
+  {
+   "word": "говорю",
+   "offset_ms": 808,
+   "duration_ms": 458
+  },
+  {
+   "word": "читаю",
+   "offset_ms": 1406,
+   "duration_ms": 583
+  },
+  {
+   "word": "и",
+   "offset_ms": 1989,
+   "duration_ms": 153
+  },
+  {
+   "word": "пишу",
+   "offset_ms": 2142,
+   "duration_ms": 333
+  },
+  {
+   "word": "по-русски",
+   "offset_ms": 2475,
+   "duration_ms": 750
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "rabotat",
+ "text": "Где ты работаешь?",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Где",
+   "offset_ms": 100,
+   "duration_ms": 417
+  },
+  {
+   "word": "ты",
+   "offset_ms": 517,
+   "duration_ms": 111
+  },
+  {
+   "word": "работаешь",
+   "offset_ms": 628,
+   "duration_ms": 889
+  }
+ ]
+}

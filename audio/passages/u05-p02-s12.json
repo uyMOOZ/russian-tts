@@ -1,0 +1,58 @@
+{
+ "id": "u05-p02-s12",
+ "text": "Потом Елена Ивановна медленно читает текст, а мы пишем диктант.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Потом",
+   "offset_ms": 100,
+   "duration_ms": 417
+  },
+  {
+   "word": "Елена",
+   "offset_ms": 517,
+   "duration_ms": 472
+  },
+  {
+   "word": "Ивановна",
+   "offset_ms": 989,
+   "duration_ms": 569
+  },
+  {
+   "word": "медленно",
+   "offset_ms": 1558,
+   "duration_ms": 444
+  },
+  {
+   "word": "читает",
+   "offset_ms": 2003,
+   "duration_ms": 431
+  },
+  {
+   "word": "текст",
+   "offset_ms": 2433,
+   "duration_ms": 472
+  },
+  {
+   "word": "а",
+   "offset_ms": 3308,
+   "duration_ms": 69
+  },
+  {
+   "word": "мы",
+   "offset_ms": 3378,
+   "duration_ms": 167
+  },
+  {
+   "word": "пишем",
+   "offset_ms": 3544,
+   "duration_ms": 375
+  },
+  {
+   "word": "диктант",
+   "offset_ms": 3919,
+   "duration_ms": 722
+  }
+ ]
+}

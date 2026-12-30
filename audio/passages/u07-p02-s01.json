@@ -1,0 +1,63 @@
+{
+ "id": "u07-p02-s01",
+ "text": "Дмитрий Антонов раньше жил в Москве и учился там в школе.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Дмитрий",
+   "offset_ms": 100,
+   "duration_ms": 639
+  },
+  {
+   "word": "Антонов",
+   "offset_ms": 739,
+   "duration_ms": 514
+  },
+  {
+   "word": "раньше",
+   "offset_ms": 1253,
+   "duration_ms": 361
+  },
+  {
+   "word": "жил",
+   "offset_ms": 1614,
+   "duration_ms": 194
+  },
+  {
+   "word": "в",
+   "offset_ms": 1808,
+   "duration_ms": 28
+  },
+  {
+   "word": "Москве",
+   "offset_ms": 1836,
+   "duration_ms": 569
+  },
+  {
+   "word": "и",
+   "offset_ms": 2406,
+   "duration_ms": 181
+  },
+  {
+   "word": "учился",
+   "offset_ms": 2586,
+   "duration_ms": 472
+  },
+  {
+   "word": "там",
+   "offset_ms": 3058,
+   "duration_ms": 222
+  },
+  {
+   "word": "в",
+   "offset_ms": 3281,
+   "duration_ms": 42
+  },
+  {
+   "word": "школе",
+   "offset_ms": 3322,
+   "duration_ms": 708
+  }
+ ]
+}

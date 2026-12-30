@@ -1,0 +1,23 @@
+{
+ "id": "u07-p05-s12",
+ "text": "Вчера было воскресенье.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Вчера",
+   "offset_ms": 100,
+   "duration_ms": 611
+  },
+  {
+   "word": "было",
+   "offset_ms": 711,
+   "duration_ms": 264
+  },
+  {
+   "word": "воскресенье",
+   "offset_ms": 975,
+   "duration_ms": 1000
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "push-v08",
+ "text": "веселье",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "веселье",
+   "offset_ms": 100,
+   "duration_ms": 972
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "kat-l02",
+ "text": "Поплыли туманы над рекой.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Поплыли",
+   "offset_ms": 100,
+   "duration_ms": 583
+  },
+  {
+   "word": "туманы",
+   "offset_ms": 683,
+   "duration_ms": 528
+  },
+  {
+   "word": "над",
+   "offset_ms": 1211,
+   "duration_ms": 194
+  },
+  {
+   "word": "рекой",
+   "offset_ms": 1406,
+   "duration_ms": 653
+  }
+ ]
+}

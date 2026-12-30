@@ -1,0 +1,48 @@
+{
+ "id": "u06-p03-s20",
+ "text": "Саша не поёт и не играет в футбол.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Саша",
+   "offset_ms": 100,
+   "duration_ms": 472
+  },
+  {
+   "word": "не",
+   "offset_ms": 572,
+   "duration_ms": 125
+  },
+  {
+   "word": "поёт",
+   "offset_ms": 697,
+   "duration_ms": 611
+  },
+  {
+   "word": "и",
+   "offset_ms": 1308,
+   "duration_ms": 69
+  },
+  {
+   "word": "не",
+   "offset_ms": 1378,
+   "duration_ms": 139
+  },
+  {
+   "word": "играет",
+   "offset_ms": 1517,
+   "duration_ms": 444
+  },
+  {
+   "word": "в",
+   "offset_ms": 1961,
+   "duration_ms": 28
+  },
+  {
+   "word": "футбол",
+   "offset_ms": 1989,
+   "duration_ms": 611
+  }
+ ]
+}

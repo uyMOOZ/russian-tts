@@ -1,0 +1,18 @@
+{
+ "id": "u02-s06",
+ "text": "Вот стакан.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Вот",
+   "offset_ms": 100,
+   "duration_ms": 444
+  },
+  {
+   "word": "стакан",
+   "offset_ms": 544,
+   "duration_ms": 708
+  }
+ ]
+}

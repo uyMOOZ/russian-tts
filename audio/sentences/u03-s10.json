@@ -1,0 +1,53 @@
+{
+ "id": "u03-s10",
+ "text": "Познакомьтесь, пожалуйста. Это Кевин. Он студент-иностранец. А это Марина.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Познакомьтесь",
+   "offset_ms": 100,
+   "duration_ms": 1069
+  },
+  {
+   "word": "пожалуйста",
+   "offset_ms": 1308,
+   "duration_ms": 875
+  },
+  {
+   "word": "Это",
+   "offset_ms": 3133,
+   "duration_ms": 389
+  },
+  {
+   "word": "Кевин",
+   "offset_ms": 3522,
+   "duration_ms": 625
+  },
+  {
+   "word": "Он",
+   "offset_ms": 5175,
+   "duration_ms": 264
+  },
+  {
+   "word": "студент-иностранец",
+   "offset_ms": 5439,
+   "duration_ms": 1597
+  },
+  {
+   "word": "А",
+   "offset_ms": 7981,
+   "duration_ms": 222
+  },
+  {
+   "word": "это",
+   "offset_ms": 8203,
+   "duration_ms": 319
+  },
+  {
+   "word": "Марина",
+   "offset_ms": 8522,
+   "duration_ms": 667
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "u05-p03-s08",
+ "text": "Он плохо говорит по-испански.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Он",
+   "offset_ms": 100,
+   "duration_ms": 306
+  },
+  {
+   "word": "плохо",
+   "offset_ms": 406,
+   "duration_ms": 431
+  },
+  {
+   "word": "говорит",
+   "offset_ms": 836,
+   "duration_ms": 444
+  },
+  {
+   "word": "по-испански",
+   "offset_ms": 1281,
+   "duration_ms": 972
+  }
+ ]
+}

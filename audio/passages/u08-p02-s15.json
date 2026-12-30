@@ -1,0 +1,58 @@
+{
+ "id": "u08-p02-s15",
+ "text": "Иногда приходит мой друг Олег, и мы играем в шахматы.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Иногда",
+   "offset_ms": 100,
+   "duration_ms": 542
+  },
+  {
+   "word": "приходит",
+   "offset_ms": 642,
+   "duration_ms": 500
+  },
+  {
+   "word": "мой",
+   "offset_ms": 1142,
+   "duration_ms": 222
+  },
+  {
+   "word": "друг",
+   "offset_ms": 1364,
+   "duration_ms": 250
+  },
+  {
+   "word": "Олег",
+   "offset_ms": 1614,
+   "duration_ms": 431
+  },
+  {
+   "word": "и",
+   "offset_ms": 2419,
+   "duration_ms": 69
+  },
+  {
+   "word": "мы",
+   "offset_ms": 2489,
+   "duration_ms": 167
+  },
+  {
+   "word": "играем",
+   "offset_ms": 2656,
+   "duration_ms": 444
+  },
+  {
+   "word": "в",
+   "offset_ms": 3100,
+   "duration_ms": 42
+  },
+  {
+   "word": "шахматы",
+   "offset_ms": 3142,
+   "duration_ms": 736
+  }
+ ]
+}

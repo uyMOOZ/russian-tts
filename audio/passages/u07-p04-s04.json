@@ -1,0 +1,43 @@
+{
+ "id": "u07-p04-s04",
+ "text": "Они учатся в университете на подготовительном факультете.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Они",
+   "offset_ms": 100,
+   "duration_ms": 403
+  },
+  {
+   "word": "учатся",
+   "offset_ms": 503,
+   "duration_ms": 403
+  },
+  {
+   "word": "в",
+   "offset_ms": 906,
+   "duration_ms": 28
+  },
+  {
+   "word": "университете",
+   "offset_ms": 933,
+   "duration_ms": 806
+  },
+  {
+   "word": "на",
+   "offset_ms": 1739,
+   "duration_ms": 111
+  },
+  {
+   "word": "подготовительном",
+   "offset_ms": 1850,
+   "duration_ms": 861
+  },
+  {
+   "word": "факультете",
+   "offset_ms": 2711,
+   "duration_ms": 903
+  }
+ ]
+}

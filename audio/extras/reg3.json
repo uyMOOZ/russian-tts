@@ -1,0 +1,18 @@
+{
+ "id": "reg3",
+ "text": "Нейтральные, дружеские",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Нейтральные",
+   "offset_ms": 100,
+   "duration_ms": 1069
+  },
+  {
+   "word": "дружеские",
+   "offset_ms": 1531,
+   "duration_ms": 944
+  }
+ ]
+}

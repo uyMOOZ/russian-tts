@@ -1,0 +1,28 @@
+{
+ "id": "u08-p02-s24",
+ "text": "Очень люблю Невский проспект.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Очень",
+   "offset_ms": 100,
+   "duration_ms": 458
+  },
+  {
+   "word": "люблю",
+   "offset_ms": 558,
+   "duration_ms": 458
+  },
+  {
+   "word": "Невский",
+   "offset_ms": 1017,
+   "duration_ms": 472
+  },
+  {
+   "word": "проспект",
+   "offset_ms": 1489,
+   "duration_ms": 847
+  }
+ ]
+}

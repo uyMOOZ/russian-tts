@@ -1,0 +1,23 @@
+{
+ "id": "okno",
+ "text": "Открой, пожалуйста, окно.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Открой",
+   "offset_ms": 100,
+   "duration_ms": 708
+  },
+  {
+   "word": "пожалуйста",
+   "offset_ms": 906,
+   "duration_ms": 833
+  },
+  {
+   "word": "окно",
+   "offset_ms": 1892,
+   "duration_ms": 583
+  }
+ ]
+}

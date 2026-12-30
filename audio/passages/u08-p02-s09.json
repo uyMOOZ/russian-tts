@@ -1,0 +1,63 @@
+{
+ "id": "u08-p02-s09",
+ "text": "Зимой я катаюсь на лыжах и коньках, а летом на велосипеде.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Зимой",
+   "offset_ms": 100,
+   "duration_ms": 528
+  },
+  {
+   "word": "я",
+   "offset_ms": 628,
+   "duration_ms": 153
+  },
+  {
+   "word": "катаюсь",
+   "offset_ms": 781,
+   "duration_ms": 472
+  },
+  {
+   "word": "на",
+   "offset_ms": 1253,
+   "duration_ms": 167
+  },
+  {
+   "word": "лыжах",
+   "offset_ms": 1419,
+   "duration_ms": 403
+  },
+  {
+   "word": "и",
+   "offset_ms": 1822,
+   "duration_ms": 83
+  },
+  {
+   "word": "коньках",
+   "offset_ms": 1906,
+   "duration_ms": 639
+  },
+  {
+   "word": "а",
+   "offset_ms": 2892,
+   "duration_ms": 83
+  },
+  {
+   "word": "летом",
+   "offset_ms": 2975,
+   "duration_ms": 403
+  },
+  {
+   "word": "на",
+   "offset_ms": 3378,
+   "duration_ms": 111
+  },
+  {
+   "word": "велосипеде",
+   "offset_ms": 3489,
+   "duration_ms": 806
+  }
+ ]
+}

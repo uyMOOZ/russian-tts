@@ -1,0 +1,13 @@
+{
+ "id": "pat2m",
+ "text": "ович",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "ович",
+   "offset_ms": 100,
+   "duration_ms": 764
+  }
+ ]
+}

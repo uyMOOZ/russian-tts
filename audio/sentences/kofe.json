@@ -1,0 +1,23 @@
+{
+ "id": "kofe",
+ "text": "Один кофе, пожалуйста.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Один",
+   "offset_ms": 100,
+   "duration_ms": 472
+  },
+  {
+   "word": "кофе",
+   "offset_ms": 572,
+   "duration_ms": 514
+  },
+  {
+   "word": "пожалуйста",
+   "offset_ms": 1211,
+   "duration_ms": 889
+  }
+ ]
+}

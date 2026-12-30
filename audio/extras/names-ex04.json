@@ -1,0 +1,33 @@
+{
+ "id": "names-ex04",
+ "text": "Господин Иванов, ваш паспорт, пожалуйста.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Господин",
+   "offset_ms": 100,
+   "duration_ms": 653
+  },
+  {
+   "word": "Иванов",
+   "offset_ms": 753,
+   "duration_ms": 611
+  },
+  {
+   "word": "ваш",
+   "offset_ms": 1517,
+   "duration_ms": 361
+  },
+  {
+   "word": "паспорт",
+   "offset_ms": 1878,
+   "duration_ms": 667
+  },
+  {
+   "word": "пожалуйста",
+   "offset_ms": 2656,
+   "duration_ms": 833
+  }
+ ]
+}

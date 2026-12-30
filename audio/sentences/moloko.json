@@ -1,0 +1,28 @@
+{
+ "id": "moloko",
+ "text": "Я пью молоко утром.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 361
+  },
+  {
+   "word": "пью",
+   "offset_ms": 461,
+   "duration_ms": 250
+  },
+  {
+   "word": "молоко",
+   "offset_ms": 711,
+   "duration_ms": 486
+  },
+  {
+   "word": "утром",
+   "offset_ms": 1197,
+   "duration_ms": 569
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "u07-p04-s13",
+ "text": "Наталья Андреевна — артистка.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Наталья",
+   "offset_ms": 100,
+   "duration_ms": 778
+  },
+  {
+   "word": "Андреевна",
+   "offset_ms": 878,
+   "duration_ms": 833
+  },
+  {
+   "word": "артистка",
+   "offset_ms": 1933,
+   "duration_ms": 875
+  }
+ ]
+}

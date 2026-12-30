@@ -1,0 +1,18 @@
+{
+ "id": "kat-v09",
+ "text": "заводить, завести",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "заводить",
+   "offset_ms": 100,
+   "duration_ms": 778
+  },
+  {
+   "word": "завести",
+   "offset_ms": 1156,
+   "duration_ms": 903
+  }
+ ]
+}

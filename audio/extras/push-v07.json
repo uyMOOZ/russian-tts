@@ -1,0 +1,18 @@
+{
+ "id": "push-v07",
+ "text": "уныние, унылый",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "уныние",
+   "offset_ms": 100,
+   "duration_ms": 861
+  },
+  {
+   "word": "унылый",
+   "offset_ms": 1294,
+   "duration_ms": 736
+  }
+ ]
+}

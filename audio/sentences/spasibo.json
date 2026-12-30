@@ -1,0 +1,18 @@
+{
+ "id": "spasibo",
+ "text": "Спасибо большое!",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Спасибо",
+   "offset_ms": 100,
+   "duration_ms": 694
+  },
+  {
+   "word": "большое",
+   "offset_ms": 794,
+   "duration_ms": 917
+  }
+ ]
+}

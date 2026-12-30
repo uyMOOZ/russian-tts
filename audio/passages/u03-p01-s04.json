@@ -1,0 +1,38 @@
+{
+ "id": "u03-p01-s04",
+ "text": "Это Москва, её столица, её центр.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Это",
+   "offset_ms": 100,
+   "duration_ms": 319
+  },
+  {
+   "word": "Москва",
+   "offset_ms": 419,
+   "duration_ms": 542
+  },
+  {
+   "word": "её",
+   "offset_ms": 1156,
+   "duration_ms": 278
+  },
+  {
+   "word": "столица",
+   "offset_ms": 1433,
+   "duration_ms": 736
+  },
+  {
+   "word": "её",
+   "offset_ms": 2322,
+   "duration_ms": 347
+  },
+  {
+   "word": "центр",
+   "offset_ms": 2669,
+   "duration_ms": 653
+  }
+ ]
+}

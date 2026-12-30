@@ -1,0 +1,33 @@
+{
+ "id": "kat-l08",
+ "text": "Про того, чьи письма берегла.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Про",
+   "offset_ms": 100,
+   "duration_ms": 222
+  },
+  {
+   "word": "того",
+   "offset_ms": 322,
+   "duration_ms": 444
+  },
+  {
+   "word": "чьи",
+   "offset_ms": 1072,
+   "duration_ms": 333
+  },
+  {
+   "word": "письма",
+   "offset_ms": 1406,
+   "duration_ms": 431
+  },
+  {
+   "word": "берегла",
+   "offset_ms": 1836,
+   "duration_ms": 597
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "u05-p04-s08",
+ "text": "Джон много говорит по-русски.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Джон",
+   "offset_ms": 100,
+   "duration_ms": 528
+  },
+  {
+   "word": "много",
+   "offset_ms": 628,
+   "duration_ms": 486
+  },
+  {
+   "word": "говорит",
+   "offset_ms": 1114,
+   "duration_ms": 458
+  },
+  {
+   "word": "по-русски",
+   "offset_ms": 1572,
+   "duration_ms": 764
+  }
+ ]
+}

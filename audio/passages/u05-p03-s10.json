@@ -1,0 +1,33 @@
+{
+ "id": "u05-p03-s10",
+ "text": "Он совсем не говорит по-немецки.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Он",
+   "offset_ms": 100,
+   "duration_ms": 264
+  },
+  {
+   "word": "совсем",
+   "offset_ms": 364,
+   "duration_ms": 472
+  },
+  {
+   "word": "не",
+   "offset_ms": 836,
+   "duration_ms": 125
+  },
+  {
+   "word": "говорит",
+   "offset_ms": 961,
+   "duration_ms": 444
+  },
+  {
+   "word": "по-немецки",
+   "offset_ms": 1406,
+   "duration_ms": 861
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "chr7",
+ "text": "Настя, Аня, Саша, Миша, Женя",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Настя",
+   "offset_ms": 100,
+   "duration_ms": 750
+  },
+  {
+   "word": "Аня",
+   "offset_ms": 1100,
+   "duration_ms": 472
+  },
+  {
+   "word": "Саша",
+   "offset_ms": 1767,
+   "duration_ms": 611
+  },
+  {
+   "word": "Миша",
+   "offset_ms": 2531,
+   "duration_ms": 528
+  },
+  {
+   "word": "Женя",
+   "offset_ms": 3211,
+   "duration_ms": 639
+  }
+ ]
+}

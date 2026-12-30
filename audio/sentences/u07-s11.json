@@ -1,0 +1,53 @@
+{
+ "id": "u07-s11",
+ "text": "Санкт-Петербург — интересный город. Посмотри, Хуан, какие здесь красивые здания!",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Санкт-Петербург",
+   "offset_ms": 100,
+   "duration_ms": 1306
+  },
+  {
+   "word": "интересный",
+   "offset_ms": 1711,
+   "duration_ms": 681
+  },
+  {
+   "word": "город",
+   "offset_ms": 2392,
+   "duration_ms": 583
+  },
+  {
+   "word": "Посмотри",
+   "offset_ms": 3994,
+   "duration_ms": 736
+  },
+  {
+   "word": "Хуан",
+   "offset_ms": 4828,
+   "duration_ms": 556
+  },
+  {
+   "word": "какие",
+   "offset_ms": 5522,
+   "duration_ms": 389
+  },
+  {
+   "word": "здесь",
+   "offset_ms": 5911,
+   "duration_ms": 306
+  },
+  {
+   "word": "красивые",
+   "offset_ms": 6217,
+   "duration_ms": 597
+  },
+  {
+   "word": "здания",
+   "offset_ms": 6814,
+   "duration_ms": 847
+  }
+ ]
+}

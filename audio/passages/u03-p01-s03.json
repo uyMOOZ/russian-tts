@@ -1,0 +1,23 @@
+{
+ "id": "u03-p01-s03",
+ "text": "Россия — моя страна.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Россия",
+   "offset_ms": 100,
+   "duration_ms": 833
+  },
+  {
+   "word": "моя",
+   "offset_ms": 1225,
+   "duration_ms": 319
+  },
+  {
+   "word": "страна",
+   "offset_ms": 1544,
+   "duration_ms": 625
+  }
+ ]
+}

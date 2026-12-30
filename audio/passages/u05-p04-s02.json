@@ -1,0 +1,48 @@
+{
+ "id": "u05-p04-s02",
+ "text": "Он инженер, но сейчас он изучает русский язык.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Он",
+   "offset_ms": 100,
+   "duration_ms": 306
+  },
+  {
+   "word": "инженер",
+   "offset_ms": 406,
+   "duration_ms": 583
+  },
+  {
+   "word": "но",
+   "offset_ms": 1281,
+   "duration_ms": 111
+  },
+  {
+   "word": "сейчас",
+   "offset_ms": 1392,
+   "duration_ms": 458
+  },
+  {
+   "word": "он",
+   "offset_ms": 1850,
+   "duration_ms": 97
+  },
+  {
+   "word": "изучает",
+   "offset_ms": 1947,
+   "duration_ms": 542
+  },
+  {
+   "word": "русский",
+   "offset_ms": 2489,
+   "duration_ms": 417
+  },
+  {
+   "word": "язык",
+   "offset_ms": 2906,
+   "duration_ms": 583
+  }
+ ]
+}

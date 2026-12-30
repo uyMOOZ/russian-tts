@@ -1,0 +1,13 @@
+{
+ "id": "nk3b",
+ "text": "Лена",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Лена",
+   "offset_ms": 100,
+   "duration_ms": 667
+  }
+ ]
+}

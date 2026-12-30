@@ -1,0 +1,48 @@
+{
+ "id": "u07-p04-s07",
+ "text": "Они хорошо учатся и уже немного говорят по-русски.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Они",
+   "offset_ms": 100,
+   "duration_ms": 333
+  },
+  {
+   "word": "хорошо",
+   "offset_ms": 433,
+   "duration_ms": 458
+  },
+  {
+   "word": "учатся",
+   "offset_ms": 892,
+   "duration_ms": 639
+  },
+  {
+   "word": "и",
+   "offset_ms": 1531,
+   "duration_ms": 125
+  },
+  {
+   "word": "уже",
+   "offset_ms": 1656,
+   "duration_ms": 208
+  },
+  {
+   "word": "немного",
+   "offset_ms": 1864,
+   "duration_ms": 472
+  },
+  {
+   "word": "говорят",
+   "offset_ms": 2336,
+   "duration_ms": 431
+  },
+  {
+   "word": "по-русски",
+   "offset_ms": 2767,
+   "duration_ms": 750
+  }
+ ]
+}

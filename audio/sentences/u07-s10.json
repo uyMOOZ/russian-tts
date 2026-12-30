@@ -1,0 +1,23 @@
+{
+ "id": "u07-s10",
+ "text": "Спасибо. До свидания.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Спасибо",
+   "offset_ms": 100,
+   "duration_ms": 1000
+  },
+  {
+   "word": "До",
+   "offset_ms": 2133,
+   "duration_ms": 264
+  },
+  {
+   "word": "свидания",
+   "offset_ms": 2397,
+   "duration_ms": 1097
+  }
+ ]
+}

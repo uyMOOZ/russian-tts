@@ -1,0 +1,38 @@
+{
+ "id": "u05-p04-s03",
+ "text": "Джон любит русский язык и литературу.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Джон",
+   "offset_ms": 100,
+   "duration_ms": 500
+  },
+  {
+   "word": "любит",
+   "offset_ms": 600,
+   "duration_ms": 361
+  },
+  {
+   "word": "русский",
+   "offset_ms": 961,
+   "duration_ms": 389
+  },
+  {
+   "word": "язык",
+   "offset_ms": 1350,
+   "duration_ms": 569
+  },
+  {
+   "word": "и",
+   "offset_ms": 1919,
+   "duration_ms": 97
+  },
+  {
+   "word": "литературу",
+   "offset_ms": 2017,
+   "duration_ms": 819
+  }
+ ]
+}

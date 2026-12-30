@@ -1,0 +1,4754 @@
+{
+ "version": 2,
+ "voice": "ru-RU-SvetlanaNeural",
+ "wordRate": "-15%",
+ "sentenceRate": "-10%",
+ "generatedAt": "2026-12-26T18:43:42",
+ "count": 1059,
+ "assets": {
+  "word:privet": {
+   "ru": "привет",
+   "rate": "-15%"
+  },
+  "word:zdravstvuyte": {
+   "ru": "здравствуйте",
+   "rate": "-15%"
+  },
+  "word:spasibo": {
+   "ru": "спасибо",
+   "rate": "-15%"
+  },
+  "word:pozhaluysta": {
+   "ru": "пожалуйста",
+   "rate": "-15%"
+  },
+  "word:dobroe-utro": {
+   "ru": "доброе утро",
+   "rate": "-15%"
+  },
+  "word:poka": {
+   "ru": "пока",
+   "rate": "-15%"
+  },
+  "word:semya": {
+   "ru": "семья",
+   "rate": "-15%"
+  },
+  "word:mama": {
+   "ru": "мама",
+   "rate": "-15%"
+  },
+  "word:papa": {
+   "ru": "папа",
+   "rate": "-15%"
+  },
+  "word:brat": {
+   "ru": "брат",
+   "rate": "-15%"
+  },
+  "word:sestra": {
+   "ru": "сестра",
+   "rate": "-15%"
+  },
+  "word:drug": {
+   "ru": "друг",
+   "rate": "-15%"
+  },
+  "word:voda": {
+   "ru": "вода",
+   "rate": "-15%"
+  },
+  "word:hleb": {
+   "ru": "хлеб",
+   "rate": "-15%"
+  },
+  "word:moloko": {
+   "ru": "молоко",
+   "rate": "-15%"
+  },
+  "word:chay": {
+   "ru": "чай",
+   "rate": "-15%"
+  },
+  "word:kofe": {
+   "ru": "кофе",
+   "rate": "-15%"
+  },
+  "word:yabloko": {
+   "ru": "яблоко",
+   "rate": "-15%"
+  },
+  "word:myaso": {
+   "ru": "мясо",
+   "rate": "-15%"
+  },
+  "word:dom": {
+   "ru": "дом",
+   "rate": "-15%"
+  },
+  "word:kniga": {
+   "ru": "книга",
+   "rate": "-15%"
+  },
+  "word:stol": {
+   "ru": "стол",
+   "rate": "-15%"
+  },
+  "word:okno": {
+   "ru": "окно",
+   "rate": "-15%"
+  },
+  "word:gorod": {
+   "ru": "город",
+   "rate": "-15%"
+  },
+  "word:moskva": {
+   "ru": "Москва",
+   "rate": "-15%"
+  },
+  "word:govorit": {
+   "ru": "говорить",
+   "rate": "-15%"
+  },
+  "word:chitat": {
+   "ru": "читать",
+   "rate": "-15%"
+  },
+  "word:pisat": {
+   "ru": "писать",
+   "rate": "-15%"
+  },
+  "word:rabotat": {
+   "ru": "работать",
+   "rate": "-15%"
+  },
+  "word:uchitsya": {
+   "ru": "учиться",
+   "rate": "-15%"
+  },
+  "word:um": {
+   "ru": "ум",
+   "rate": "-15%"
+  },
+  "word:tomat": {
+   "ru": "томат",
+   "rate": "-15%"
+  },
+  "word:poet": {
+   "ru": "поэт",
+   "rate": "-15%"
+  },
+  "word:sup": {
+   "ru": "суп",
+   "rate": "-15%"
+  },
+  "word:son": {
+   "ru": "сон",
+   "rate": "-15%"
+  },
+  "word:most": {
+   "ru": "мост",
+   "rate": "-15%"
+  },
+  "word:sto": {
+   "ru": "сто",
+   "rate": "-15%"
+  },
+  "word:sous": {
+   "ru": "соус",
+   "rate": "-15%"
+  },
+  "word:ananas": {
+   "ru": "ананас",
+   "rate": "-15%"
+  },
+  "word:syn": {
+   "ru": "сын",
+   "rate": "-15%"
+  },
+  "word:kot": {
+   "ru": "кот",
+   "rate": "-15%"
+  },
+  "word:kassa": {
+   "ru": "касса",
+   "rate": "-15%"
+  },
+  "word:kapusta": {
+   "ru": "капуста",
+   "rate": "-15%"
+  },
+  "word:komnata": {
+   "ru": "комната",
+   "rate": "-15%"
+  },
+  "word:uksus": {
+   "ru": "уксус",
+   "rate": "-15%"
+  },
+  "word:kosmos": {
+   "ru": "космос",
+   "rate": "-15%"
+  },
+  "word:nos": {
+   "ru": "нос",
+   "rate": "-15%"
+  },
+  "word:sok": {
+   "ru": "сок",
+   "rate": "-15%"
+  },
+  "word:tyotya": {
+   "ru": "тётя",
+   "rate": "-15%"
+  },
+  "word:utka": {
+   "ru": "утка",
+   "rate": "-15%"
+  },
+  "word:chas": {
+   "ru": "час",
+   "rate": "-15%"
+  },
+  "word:tak": {
+   "ru": "так",
+   "rate": "-15%"
+  },
+  "word:kak": {
+   "ru": "как",
+   "rate": "-15%"
+  },
+  "word:kto": {
+   "ru": "кто",
+   "rate": "-15%"
+  },
+  "word:chto": {
+   "ru": "что",
+   "rate": "-15%"
+  },
+  "word:eto": {
+   "ru": "это",
+   "rate": "-15%"
+  },
+  "word:to": {
+   "ru": "то",
+   "rate": "-15%"
+  },
+  "word:poetomu": {
+   "ru": "поэтому",
+   "rate": "-15%"
+  },
+  "word:potomu": {
+   "ru": "потому",
+   "rate": "-15%"
+  },
+  "word:potom": {
+   "ru": "потом",
+   "rate": "-15%"
+  },
+  "word:a": {
+   "ru": "а",
+   "rate": "-15%"
+  },
+  "word:no": {
+   "ru": "но",
+   "rate": "-15%"
+  },
+  "word:i": {
+   "ru": "и",
+   "rate": "-15%"
+  },
+  "word:ya": {
+   "ru": "я",
+   "rate": "-15%"
+  },
+  "word:my": {
+   "ru": "мы",
+   "rate": "-15%"
+  },
+  "word:ty": {
+   "ru": "ты",
+   "rate": "-15%"
+  },
+  "word:on": {
+   "ru": "он",
+   "rate": "-15%"
+  },
+  "word:ona": {
+   "ru": "она",
+   "rate": "-15%"
+  },
+  "word:ono": {
+   "ru": "оно",
+   "rate": "-15%"
+  },
+  "word:oni": {
+   "ru": "они",
+   "rate": "-15%"
+  },
+  "word:chasto": {
+   "ru": "часто",
+   "rate": "-15%"
+  },
+  "word:tam": {
+   "ru": "там",
+   "rate": "-15%"
+  },
+  "word:tut": {
+   "ru": "тут",
+   "rate": "-15%"
+  },
+  "word:ot": {
+   "ru": "от",
+   "rate": "-15%"
+  },
+  "word:u": {
+   "ru": "у",
+   "rate": "-15%"
+  },
+  "word:muzykant": {
+   "ru": "музыкант",
+   "rate": "-15%"
+  },
+  "word:noga": {
+   "ru": "нога",
+   "rate": "-15%"
+  },
+  "word:vystavka": {
+   "ru": "выставка",
+   "rate": "-15%"
+  },
+  "word:gaz": {
+   "ru": "газ",
+   "rate": "-15%"
+  },
+  "word:subbota": {
+   "ru": "суббота",
+   "rate": "-15%"
+  },
+  "word:gora": {
+   "ru": "гора",
+   "rate": "-15%"
+  },
+  "word:sobaka": {
+   "ru": "собака",
+   "rate": "-15%"
+  },
+  "word:sumka": {
+   "ru": "сумка",
+   "rate": "-15%"
+  },
+  "word:bar": {
+   "ru": "бар",
+   "rate": "-15%"
+  },
+  "word:stakan": {
+   "ru": "стакан",
+   "rate": "-15%"
+  },
+  "word:sport": {
+   "ru": "спорт",
+   "rate": "-15%"
+  },
+  "word:bank": {
+   "ru": "банк",
+   "rate": "-15%"
+  },
+  "word:pasport": {
+   "ru": "паспорт",
+   "rate": "-15%"
+  },
+  "word:bukva": {
+   "ru": "буква",
+   "rate": "-15%"
+  },
+  "word:tort": {
+   "ru": "торт",
+   "rate": "-15%"
+  },
+  "word:banan": {
+   "ru": "банан",
+   "rate": "-15%"
+  },
+  "word:kosmonavt": {
+   "ru": "космонавт",
+   "rate": "-15%"
+  },
+  "word:urok": {
+   "ru": "урок",
+   "rate": "-15%"
+  },
+  "word:foto": {
+   "ru": "фото",
+   "rate": "-15%"
+  },
+  "word:utro": {
+   "ru": "утро",
+   "rate": "-15%"
+  },
+  "word:kofta": {
+   "ru": "кофта",
+   "rate": "-15%"
+  },
+  "word:sad": {
+   "ru": "сад",
+   "rate": "-15%"
+  },
+  "word:rabota": {
+   "ru": "работа",
+   "rate": "-15%"
+  },
+  "word:gruppa": {
+   "ru": "группа",
+   "rate": "-15%"
+  },
+  "word:fontan": {
+   "ru": "фонтан",
+   "rate": "-15%"
+  },
+  "word:podruga": {
+   "ru": "подруга",
+   "rate": "-15%"
+  },
+  "word:pogoda": {
+   "ru": "погода",
+   "rate": "-15%"
+  },
+  "word:avtobus": {
+   "ru": "автобус",
+   "rate": "-15%"
+  },
+  "word:ruka": {
+   "ru": "рука",
+   "rate": "-15%"
+  },
+  "word:vuz": {
+   "ru": "вуз",
+   "rate": "-15%"
+  },
+  "word:rynok": {
+   "ru": "рынок",
+   "rate": "-15%"
+  },
+  "word:vaza": {
+   "ru": "ваза",
+   "rate": "-15%"
+  },
+  "word:vhod": {
+   "ru": "вход",
+   "rate": "-15%"
+  },
+  "word:vyhod": {
+   "ru": "выход",
+   "rate": "-15%"
+  },
+  "word:povar": {
+   "ru": "повар",
+   "rate": "-15%"
+  },
+  "word:uho": {
+   "ru": "ухо",
+   "rate": "-15%"
+  },
+  "word:zavod": {
+   "ru": "завод",
+   "rate": "-15%"
+  },
+  "word:zavtrak": {
+   "ru": "завтрак",
+   "rate": "-15%"
+  },
+  "word:sahar": {
+   "ru": "сахар",
+   "rate": "-15%"
+  },
+  "word:student": {
+   "ru": "студент",
+   "rate": "-15%"
+  },
+  "word:studentka": {
+   "ru": "студентка",
+   "rate": "-15%"
+  },
+  "word:gde": {
+   "ru": "где",
+   "rate": "-15%"
+  },
+  "word:kogda": {
+   "ru": "когда",
+   "rate": "-15%"
+  },
+  "word:suho": {
+   "ru": "сухо",
+   "rate": "-15%"
+  },
+  "word:vot": {
+   "ru": "вот",
+   "rate": "-15%"
+  },
+  "word:vy": {
+   "ru": "вы",
+   "rate": "-15%"
+  },
+  "word:utrom": {
+   "ru": "утром",
+   "rate": "-15%"
+  },
+  "word:da": {
+   "ru": "да",
+   "rate": "-15%"
+  },
+  "word:ne": {
+   "ru": "не",
+   "rate": "-15%"
+  },
+  "word:net": {
+   "ru": "нет",
+   "rate": "-15%"
+  },
+  "word:doma": {
+   "ru": "дома",
+   "rate": "-15%"
+  },
+  "word:rano": {
+   "ru": "рано",
+   "rate": "-15%"
+  },
+  "word:pozdno": {
+   "ru": "поздно",
+   "rate": "-15%"
+  },
+  "word:zvat": {
+   "ru": "звать",
+   "rate": "-15%"
+  },
+  "word:stoyat": {
+   "ru": "стоять",
+   "rate": "-15%"
+  },
+  "word:zapomnit": {
+   "ru": "запомнить",
+   "rate": "-15%"
+  },
+  "word:davay": {
+   "ru": "давай",
+   "rate": "-15%"
+  },
+  "word:doska": {
+   "ru": "доска",
+   "rate": "-15%"
+  },
+  "word:zal": {
+   "ru": "зал",
+   "rate": "-15%"
+  },
+  "word:zvuk": {
+   "ru": "звук",
+   "rate": "-15%"
+  },
+  "word:zub": {
+   "ru": "зуб",
+   "rate": "-15%"
+  },
+  "word:institut": {
+   "ru": "институт",
+   "rate": "-15%"
+  },
+  "word:karandash": {
+   "ru": "карандаш",
+   "rate": "-15%"
+  },
+  "word:karta": {
+   "ru": "карта",
+   "rate": "-15%"
+  },
+  "word:klass": {
+   "ru": "класс",
+   "rate": "-15%"
+  },
+  "word:lampa": {
+   "ru": "лампа",
+   "rate": "-15%"
+  },
+  "word:ostrov": {
+   "ru": "остров",
+   "rate": "-15%"
+  },
+  "word:park": {
+   "ru": "парк",
+   "rate": "-15%"
+  },
+  "word:rasskaz": {
+   "ru": "рассказ",
+   "rate": "-15%"
+  },
+  "word:rubashka": {
+   "ru": "рубашка",
+   "rate": "-15%"
+  },
+  "word:slovo": {
+   "ru": "слово",
+   "rate": "-15%"
+  },
+  "word:strana": {
+   "ru": "страна",
+   "rate": "-15%"
+  },
+  "word:stul": {
+   "ru": "стул",
+   "rate": "-15%"
+  },
+  "word:futbol": {
+   "ru": "футбол",
+   "rate": "-15%"
+  },
+  "word:shkaf": {
+   "ru": "шкаф",
+   "rate": "-15%"
+  },
+  "word:shkola": {
+   "ru": "школа",
+   "rate": "-15%"
+  },
+  "word:etazh": {
+   "ru": "этаж",
+   "rate": "-15%"
+  },
+  "word:zhurnal": {
+   "ru": "журнал",
+   "rate": "-15%"
+  },
+  "word:maslo": {
+   "ru": "масло",
+   "rate": "-15%"
+  },
+  "word:more": {
+   "ru": "море",
+   "rate": "-15%"
+  },
+  "word:mylo": {
+   "ru": "мыло",
+   "rate": "-15%"
+  },
+  "word:ryba": {
+   "ru": "рыба",
+   "rate": "-15%"
+  },
+  "word:slovar": {
+   "ru": "словарь",
+   "rate": "-15%"
+  },
+  "word:stolitsa": {
+   "ru": "столица",
+   "rate": "-15%"
+  },
+  "word:syr": {
+   "ru": "сыр",
+   "rate": "-15%"
+  },
+  "word:tetrad": {
+   "ru": "тетрадь",
+   "rate": "-15%"
+  },
+  "word:tramvay": {
+   "ru": "трамвай",
+   "rate": "-15%"
+  },
+  "word:fotografia": {
+   "ru": "фотография",
+   "rate": "-15%"
+  },
+  "word:tsentr": {
+   "ru": "центр",
+   "rate": "-15%"
+  },
+  "word:uchebnik": {
+   "ru": "учебник",
+   "rate": "-15%"
+  },
+  "word:vrach": {
+   "ru": "врач",
+   "rate": "-15%"
+  },
+  "word:orekh": {
+   "ru": "орех",
+   "rate": "-15%"
+  },
+  "word:poezd": {
+   "ru": "поезд",
+   "rate": "-15%"
+  },
+  "word:chelovek": {
+   "ru": "человек",
+   "rate": "-15%"
+  },
+  "word:rebyonok": {
+   "ru": "ребёнок",
+   "rate": "-15%"
+  },
+  "word:student-inostranets": {
+   "ru": "студент-иностранец",
+   "rate": "-15%"
+  },
+  "word:prepodavatel": {
+   "ru": "преподаватель",
+   "rate": "-15%"
+  },
+  "word:aspirantka": {
+   "ru": "аспирантка",
+   "rate": "-15%"
+  },
+  "word:imya": {
+   "ru": "имя",
+   "rate": "-15%"
+  },
+  "word:familiya": {
+   "ru": "фамилия",
+   "rate": "-15%"
+  },
+  "word:otchestvo": {
+   "ru": "отчество",
+   "rate": "-15%"
+  },
+  "word:moy": {
+   "ru": "мой",
+   "rate": "-15%"
+  },
+  "word:tvoy": {
+   "ru": "твой",
+   "rate": "-15%"
+  },
+  "word:ego": {
+   "ru": "его",
+   "rate": "-15%"
+  },
+  "word:eyo": {
+   "ru": "её",
+   "rate": "-15%"
+  },
+  "word:ih": {
+   "ru": "их",
+   "rate": "-15%"
+  },
+  "word:nash": {
+   "ru": "наш",
+   "rate": "-15%"
+  },
+  "word:chey": {
+   "ru": "чей",
+   "rate": "-15%"
+  },
+  "word:vash": {
+   "ru": "ваш",
+   "rate": "-15%"
+  },
+  "word:ploho": {
+   "ru": "плохо",
+   "rate": "-15%"
+  },
+  "word:vazhno": {
+   "ru": "важно",
+   "rate": "-15%"
+  },
+  "word:khorosho": {
+   "ru": "хорошо",
+   "rate": "-15%"
+  },
+  "word:tozhe": {
+   "ru": "тоже",
+   "rate": "-15%"
+  },
+  "word:ochen": {
+   "ru": "очень",
+   "rate": "-15%"
+  },
+  "word:priyatno": {
+   "ru": "приятно",
+   "rate": "-15%"
+  },
+  "word:rad": {
+   "ru": "рад",
+   "rate": "-15%"
+  },
+  "word:poznakomitsya": {
+   "ru": "познакомиться",
+   "rate": "-15%"
+  },
+  "word:rossiya": {
+   "ru": "Россия",
+   "rate": "-15%"
+  },
+  "word:sankt-peterburg": {
+   "ru": "Санкт-Петербург",
+   "rate": "-15%"
+  },
+  "word:auditoriya": {
+   "ru": "аудитория",
+   "rate": "-15%"
+  },
+  "word:bufet": {
+   "ru": "буфет",
+   "rate": "-15%"
+  },
+  "word:babushka": {
+   "ru": "бабушка",
+   "rate": "-15%"
+  },
+  "word:gazeta": {
+   "ru": "газета",
+   "rate": "-15%"
+  },
+  "word:dengi": {
+   "ru": "деньги",
+   "rate": "-15%"
+  },
+  "word:derevo": {
+   "ru": "дерево",
+   "rate": "-15%"
+  },
+  "word:dochka": {
+   "ru": "дочка",
+   "rate": "-15%"
+  },
+  "word:dyadya": {
+   "ru": "дядя",
+   "rate": "-15%"
+  },
+  "word:dedushka": {
+   "ru": "дедушка",
+   "rate": "-15%"
+  },
+  "word:zhurnalist": {
+   "ru": "журналист",
+   "rate": "-15%"
+  },
+  "word:zadacha": {
+   "ru": "задача",
+   "rate": "-15%"
+  },
+  "word:zdanie": {
+   "ru": "здание",
+   "rate": "-15%"
+  },
+  "word:inzhener": {
+   "ru": "инженер",
+   "rate": "-15%"
+  },
+  "word:kompyuter": {
+   "ru": "компьютер",
+   "rate": "-15%"
+  },
+  "word:mat": {
+   "ru": "мать",
+   "rate": "-15%"
+  },
+  "word:metro": {
+   "ru": "метро",
+   "rate": "-15%"
+  },
+  "word:muzey": {
+   "ru": "музей",
+   "rate": "-15%"
+  },
+  "word:obed": {
+   "ru": "обед",
+   "rate": "-15%"
+  },
+  "word:obshchezhitie": {
+   "ru": "общежитие",
+   "rate": "-15%"
+  },
+  "word:otets": {
+   "ru": "отец",
+   "rate": "-15%"
+  },
+  "word:oshibka": {
+   "ru": "ошибка",
+   "rate": "-15%"
+  },
+  "word:pereryv": {
+   "ru": "перерыв",
+   "rate": "-15%"
+  },
+  "word:pismo": {
+   "ru": "письмо",
+   "rate": "-15%"
+  },
+  "word:ruchka": {
+   "ru": "ручка",
+   "rate": "-15%"
+  },
+  "word:rodina": {
+   "ru": "родина",
+   "rate": "-15%"
+  },
+  "word:tekst": {
+   "ru": "текст",
+   "rate": "-15%"
+  },
+  "word:stihi": {
+   "ru": "стихи",
+   "rate": "-15%"
+  },
+  "word:delat": {
+   "ru": "делать",
+   "rate": "-15%"
+  },
+  "word:dumat": {
+   "ru": "думать",
+   "rate": "-15%"
+  },
+  "word:znat": {
+   "ru": "знать",
+   "rate": "-15%"
+  },
+  "word:izuchat": {
+   "ru": "изучать",
+   "rate": "-15%"
+  },
+  "word:ispravlyat": {
+   "ru": "исправлять",
+   "rate": "-15%"
+  },
+  "word:otvechat": {
+   "ru": "отвечать",
+   "rate": "-15%"
+  },
+  "word:otdyhat": {
+   "ru": "отдыхать",
+   "rate": "-15%"
+  },
+  "word:povtoryat": {
+   "ru": "повторять",
+   "rate": "-15%"
+  },
+  "word:ponimat": {
+   "ru": "понимать",
+   "rate": "-15%"
+  },
+  "word:proveryat": {
+   "ru": "проверять",
+   "rate": "-15%"
+  },
+  "word:rasskazyvat": {
+   "ru": "рассказывать",
+   "rate": "-15%"
+  },
+  "word:reshat": {
+   "ru": "решать",
+   "rate": "-15%"
+  },
+  "word:slushat": {
+   "ru": "слушать",
+   "rate": "-15%"
+  },
+  "word:sprashivat": {
+   "ru": "спрашивать",
+   "rate": "-15%"
+  },
+  "word:russkiy": {
+   "ru": "русский",
+   "rate": "-15%"
+  },
+  "word:seychas": {
+   "ru": "сейчас",
+   "rate": "-15%"
+  },
+  "word:yazyk": {
+   "ru": "язык",
+   "rate": "-15%"
+  },
+  "word:amerikanets": {
+   "ru": "американец",
+   "rate": "-15%"
+  },
+  "word:geografiya": {
+   "ru": "география",
+   "rate": "-15%"
+  },
+  "word:grammatika": {
+   "ru": "грамматика",
+   "rate": "-15%"
+  },
+  "word:diktant": {
+   "ru": "диктант",
+   "rate": "-15%"
+  },
+  "word:inostranets": {
+   "ru": "иностранец",
+   "rate": "-15%"
+  },
+  "word:istoriya": {
+   "ru": "история",
+   "rate": "-15%"
+  },
+  "word:literatura": {
+   "ru": "литература",
+   "rate": "-15%"
+  },
+  "word:matematika": {
+   "ru": "математика",
+   "rate": "-15%"
+  },
+  "word:muzyka": {
+   "ru": "музыка",
+   "rate": "-15%"
+  },
+  "word:statya": {
+   "ru": "статья",
+   "rate": "-15%"
+  },
+  "word:fizika": {
+   "ru": "физика",
+   "rate": "-15%"
+  },
+  "word:himiya": {
+   "ru": "химия",
+   "rate": "-15%"
+  },
+  "word:god": {
+   "ru": "год",
+   "rate": "-15%"
+  },
+  "word:radio": {
+   "ru": "радио",
+   "rate": "-15%"
+  },
+  "word:universitet": {
+   "ru": "университет",
+   "rate": "-15%"
+  },
+  "word:uprazhnenie": {
+   "ru": "упражнение",
+   "rate": "-15%"
+  },
+  "word:rod": {
+   "ru": "род",
+   "rate": "-15%"
+  },
+  "word:arabskiy": {
+   "ru": "арабский",
+   "rate": "-15%"
+  },
+  "word:kazhdyy": {
+   "ru": "каждый",
+   "rate": "-15%"
+  },
+  "word:lyubimyy": {
+   "ru": "любимый",
+   "rate": "-15%"
+  },
+  "word:kitayskiy": {
+   "ru": "китайский",
+   "rate": "-15%"
+  },
+  "word:videt": {
+   "ru": "видеть",
+   "rate": "-15%"
+  },
+  "word:lyubit": {
+   "ru": "любить",
+   "rate": "-15%"
+  },
+  "word:perevodit": {
+   "ru": "переводить",
+   "rate": "-15%"
+  },
+  "word:smotret": {
+   "ru": "смотреть",
+   "rate": "-15%"
+  },
+  "word:skazhite": {
+   "ru": "скажите",
+   "rate": "-15%"
+  },
+  "word:uchit": {
+   "ru": "учить",
+   "rate": "-15%"
+  },
+  "word:po-kitayski": {
+   "ru": "по-китайски",
+   "rate": "-15%"
+  },
+  "word:po-angliyski": {
+   "ru": "по-английски",
+   "rate": "-15%"
+  },
+  "word:po-nemetski": {
+   "ru": "по-немецки",
+   "rate": "-15%"
+  },
+  "word:po-russki": {
+   "ru": "по-русски",
+   "rate": "-15%"
+  },
+  "word:po-frantsuzski": {
+   "ru": "по-французски",
+   "rate": "-15%"
+  },
+  "word:po-yaponski": {
+   "ru": "по-японски",
+   "rate": "-15%"
+  },
+  "word:po-koreyski": {
+   "ru": "по-корейски",
+   "rate": "-15%"
+  },
+  "word:potomu-chto": {
+   "ru": "потому что",
+   "rate": "-15%"
+  },
+  "word:pochemu": {
+   "ru": "почему",
+   "rate": "-15%"
+  },
+  "word:pravilno": {
+   "ru": "правильно",
+   "rate": "-15%"
+  },
+  "word:sovsem": {
+   "ru": "совсем",
+   "rate": "-15%"
+  },
+  "word:tiho": {
+   "ru": "тихо",
+   "rate": "-15%"
+  },
+  "word:bystro": {
+   "ru": "быстро",
+   "rate": "-15%"
+  },
+  "word:vnimatelno": {
+   "ru": "внимательно",
+   "rate": "-15%"
+  },
+  "word:gromko": {
+   "ru": "громко",
+   "rate": "-15%"
+  },
+  "word:davno": {
+   "ru": "давно",
+   "rate": "-15%"
+  },
+  "word:eshche": {
+   "ru": "ещё",
+   "rate": "-15%"
+  },
+  "word:interesno": {
+   "ru": "интересно",
+   "rate": "-15%"
+  },
+  "word:krasivo": {
+   "ru": "красиво",
+   "rate": "-15%"
+  },
+  "word:medlenno": {
+   "ru": "медленно",
+   "rate": "-15%"
+  },
+  "word:mnogo": {
+   "ru": "много",
+   "rate": "-15%"
+  },
+  "word:nemnogo": {
+   "ru": "немного",
+   "rate": "-15%"
+  },
+  "word:neploho": {
+   "ru": "неплохо",
+   "rate": "-15%"
+  },
+  "word:obyazatelno": {
+   "ru": "обязательно",
+   "rate": "-15%"
+  },
+  "word:tolko": {
+   "ru": "только",
+   "rate": "-15%"
+  },
+  "word:ves": {
+   "ru": "весь",
+   "rate": "-15%"
+  },
+  "word:prepodavatelnitsa": {
+   "ru": "преподавательница",
+   "rate": "-15%"
+  },
+  "word:obyasnyat": {
+   "ru": "объяснять",
+   "rate": "-15%"
+  },
+  "word:snachala": {
+   "ru": "сначала",
+   "rate": "-15%"
+  },
+  "word:uzhe": {
+   "ru": "уже",
+   "rate": "-15%"
+  },
+  "word:mesyats": {
+   "ru": "месяц",
+   "rate": "-15%"
+  },
+  "word:angliyskiy": {
+   "ru": "английский",
+   "rate": "-15%"
+  },
+  "word:ispanskiy": {
+   "ru": "испанский",
+   "rate": "-15%"
+  },
+  "word:frantsuzskiy": {
+   "ru": "французский",
+   "rate": "-15%"
+  },
+  "word:nemetskiy": {
+   "ru": "немецкий",
+   "rate": "-15%"
+  },
+  "word:prekrasno": {
+   "ru": "прекрасно",
+   "rate": "-15%"
+  },
+  "word:rodnoy": {
+   "ru": "родной",
+   "rate": "-15%"
+  },
+  "word:pisatel": {
+   "ru": "писатель",
+   "rate": "-15%"
+  },
+  "word:film": {
+   "ru": "фильм",
+   "rate": "-15%"
+  },
+  "word:magnitofon": {
+   "ru": "магнитофон",
+   "rate": "-15%"
+  },
+  "word:vmeste": {
+   "ru": "вместе",
+   "rate": "-15%"
+  },
+  "word:den": {
+   "ru": "день",
+   "rate": "-15%"
+  },
+  "word:nepravilno": {
+   "ru": "неправильно",
+   "rate": "-15%"
+  },
+  "word:novyy": {
+   "ru": "новый",
+   "rate": "-15%"
+  },
+  "word:anekdot": {
+   "ru": "анекдот",
+   "rate": "-15%"
+  },
+  "word:artistka": {
+   "ru": "артистка",
+   "rate": "-15%"
+  },
+  "word:vecher": {
+   "ru": "вечер",
+   "rate": "-15%"
+  },
+  "word:devushka": {
+   "ru": "девушка",
+   "rate": "-15%"
+  },
+  "word:delo": {
+   "ru": "дело",
+   "rate": "-15%"
+  },
+  "word:diskoteka": {
+   "ru": "дискотека",
+   "rate": "-15%"
+  },
+  "word:zhizn": {
+   "ru": "жизнь",
+   "rate": "-15%"
+  },
+  "word:mel": {
+   "ru": "мел",
+   "rate": "-15%"
+  },
+  "word:nastroenie": {
+   "ru": "настроение",
+   "rate": "-15%"
+  },
+  "word:pesnya": {
+   "ru": "песня",
+   "rate": "-15%"
+  },
+  "word:sportmenka": {
+   "ru": "спортсменка",
+   "rate": "-15%"
+  },
+  "word:tennis": {
+   "ru": "теннис",
+   "rate": "-15%"
+  },
+  "word:ulitsa": {
+   "ru": "улица",
+   "rate": "-15%"
+  },
+  "word:filolog": {
+   "ru": "филолог",
+   "rate": "-15%"
+  },
+  "word:tsvet": {
+   "ru": "цвет",
+   "rate": "-15%"
+  },
+  "word:shutka": {
+   "ru": "шутка",
+   "rate": "-15%"
+  },
+  "word:belyy": {
+   "ru": "белый",
+   "rate": "-15%"
+  },
+  "word:bolshoy": {
+   "ru": "большой",
+   "rate": "-15%"
+  },
+  "word:vesyolyy": {
+   "ru": "весёлый",
+   "rate": "-15%"
+  },
+  "word:vnimatelnyy": {
+   "ru": "внимательный",
+   "rate": "-15%"
+  },
+  "word:glupyy": {
+   "ru": "глупый",
+   "rate": "-15%"
+  },
+  "word:grustnyy": {
+   "ru": "грустный",
+   "rate": "-15%"
+  },
+  "word:dobryy": {
+   "ru": "добрый",
+   "rate": "-15%"
+  },
+  "word:domashniy": {
+   "ru": "домашний",
+   "rate": "-15%"
+  },
+  "word:zhyoltyy": {
+   "ru": "жёлтый",
+   "rate": "-15%"
+  },
+  "word:zelyonyy": {
+   "ru": "зелёный",
+   "rate": "-15%"
+  },
+  "word:zloy": {
+   "ru": "злой",
+   "rate": "-15%"
+  },
+  "word:inostrannyy": {
+   "ru": "иностранный",
+   "rate": "-15%"
+  },
+  "word:interesnyy": {
+   "ru": "интересный",
+   "rate": "-15%"
+  },
+  "word:kakoy": {
+   "ru": "какой",
+   "rate": "-15%"
+  },
+  "word:korichnevyy": {
+   "ru": "коричневый",
+   "rate": "-15%"
+  },
+  "word:krasivyy": {
+   "ru": "красивый",
+   "rate": "-15%"
+  },
+  "word:krasnyy": {
+   "ru": "красный",
+   "rate": "-15%"
+  },
+  "word:lyogkiy": {
+   "ru": "лёгкий",
+   "rate": "-15%"
+  },
+  "word:malenkiy": {
+   "ru": "маленький",
+   "rate": "-15%"
+  },
+  "word:molodoy": {
+   "ru": "молодой",
+   "rate": "-15%"
+  },
+  "word:pozhiloy": {
+   "ru": "пожилой",
+   "rate": "-15%"
+  },
+  "word:posledniy": {
+   "ru": "последний",
+   "rate": "-15%"
+  },
+  "word:seryoznyy": {
+   "ru": "серьёзный",
+   "rate": "-15%"
+  },
+  "word:seryy": {
+   "ru": "серый",
+   "rate": "-15%"
+  },
+  "word:siniy": {
+   "ru": "синий",
+   "rate": "-15%"
+  },
+  "word:sosedniy": {
+   "ru": "соседний",
+   "rate": "-15%"
+  },
+  "word:staryy": {
+   "ru": "старый",
+   "rate": "-15%"
+  },
+  "word:studencheskiy": {
+   "ru": "студенческий",
+   "rate": "-15%"
+  },
+  "word:trudnyy": {
+   "ru": "трудный",
+   "rate": "-15%"
+  },
+  "word:umnyy": {
+   "ru": "умный",
+   "rate": "-15%"
+  },
+  "word:chyornyy": {
+   "ru": "чёрный",
+   "rate": "-15%"
+  },
+  "word:shirokiy": {
+   "ru": "широкий",
+   "rate": "-15%"
+  },
+  "word:igrat": {
+   "ru": "играть",
+   "rate": "-15%"
+  },
+  "word:moch": {
+   "ru": "мочь",
+   "rate": "-15%"
+  },
+  "word:pet": {
+   "ru": "петь",
+   "rate": "-15%"
+  },
+  "word:tantsevat": {
+   "ru": "танцевать",
+   "rate": "-15%"
+  },
+  "word:hotet": {
+   "ru": "хотеть",
+   "rate": "-15%"
+  },
+  "word:vecherom": {
+   "ru": "вечером",
+   "rate": "-15%"
+  },
+  "word:zavtra": {
+   "ru": "завтра",
+   "rate": "-15%"
+  },
+  "word:konechno": {
+   "ru": "конечно",
+   "rate": "-15%"
+  },
+  "word:otlichno": {
+   "ru": "отлично",
+   "rate": "-15%"
+  },
+  "word:pochti": {
+   "ru": "почти",
+   "rate": "-15%"
+  },
+  "word:segodnya": {
+   "ru": "сегодня",
+   "rate": "-15%"
+  },
+  "word:odin": {
+   "ru": "один",
+   "rate": "-15%"
+  },
+  "word:dva": {
+   "ru": "два",
+   "rate": "-15%"
+  },
+  "word:tri": {
+   "ru": "три",
+   "rate": "-15%"
+  },
+  "word:chetyre": {
+   "ru": "четыре",
+   "rate": "-15%"
+  },
+  "word:pyat": {
+   "ru": "пять",
+   "rate": "-15%"
+  },
+  "word:shest": {
+   "ru": "шесть",
+   "rate": "-15%"
+  },
+  "word:artist": {
+   "ru": "артист",
+   "rate": "-15%"
+  },
+  "word:sportsmen": {
+   "ru": "спортсмен",
+   "rate": "-15%"
+  },
+  "word:inogda": {
+   "ru": "иногда",
+   "rate": "-15%"
+  },
+  "word:pravda": {
+   "ru": "правда",
+   "rate": "-15%"
+  },
+  "word:televizor": {
+   "ru": "телевизор",
+   "rate": "-15%"
+  },
+  "word:nevnimatelnyy": {
+   "ru": "невнимательный",
+   "rate": "-15%"
+  },
+  "word:neseryoznyy": {
+   "ru": "несерьёзный",
+   "rate": "-15%"
+  },
+  "word:neinteresnyy": {
+   "ru": "неинтересный",
+   "rate": "-15%"
+  },
+  "word:do-svidaniya": {
+   "ru": "До свидания!",
+   "rate": "-15%"
+  },
+  "word:dobryy-den": {
+   "ru": "Добрый день!",
+   "rate": "-15%"
+  },
+  "word:khoroshiy": {
+   "ru": "хороший",
+   "rate": "-15%"
+  },
+  "word:byt": {
+   "ru": "быть",
+   "rate": "-15%"
+  },
+  "word:agronom": {
+   "ru": "агроном",
+   "rate": "-15%"
+  },
+  "word:akademiya": {
+   "ru": "академия",
+   "rate": "-15%"
+  },
+  "word:apteka": {
+   "ru": "аптека",
+   "rate": "-15%"
+  },
+  "word:biblioteka": {
+   "ru": "библиотека",
+   "rate": "-15%"
+  },
+  "word:biznesmen": {
+   "ru": "бизнесмен",
+   "rate": "-15%"
+  },
+  "word:gostinitsa": {
+   "ru": "гостиница",
+   "rate": "-15%"
+  },
+  "word:dvorets": {
+   "ru": "дворец",
+   "rate": "-15%"
+  },
+  "word:derevnya": {
+   "ru": "деревня",
+   "rate": "-15%"
+  },
+  "word:dom-otdyha": {
+   "ru": "дом отдыха",
+   "rate": "-15%"
+  },
+  "word:zhena": {
+   "ru": "жена",
+   "rate": "-15%"
+  },
+  "word:istorik": {
+   "ru": "историк",
+   "rate": "-15%"
+  },
+  "word:kinoteatr": {
+   "ru": "кинотеатр",
+   "rate": "-15%"
+  },
+  "word:klub": {
+   "ru": "клуб",
+   "rate": "-15%"
+  },
+  "word:kultura": {
+   "ru": "культура",
+   "rate": "-15%"
+  },
+  "word:kurs": {
+   "ru": "курс",
+   "rate": "-15%"
+  },
+  "word:moskvich": {
+   "ru": "москвич",
+   "rate": "-15%"
+  },
+  "word:ostanovka": {
+   "ru": "остановка",
+   "rate": "-15%"
+  },
+  "word:pensioner": {
+   "ru": "пенсионер",
+   "rate": "-15%"
+  },
+  "word:pensiya": {
+   "ru": "пенсия",
+   "rate": "-15%"
+  },
+  "word:ploshchad": {
+   "ru": "площадь",
+   "rate": "-15%"
+  },
+  "word:poliklinika": {
+   "ru": "поликлиника",
+   "rate": "-15%"
+  },
+  "word:pochta": {
+   "ru": "почта",
+   "rate": "-15%"
+  },
+  "word:predlozhenie": {
+   "ru": "предложение",
+   "rate": "-15%"
+  },
+  "word:prodavets": {
+   "ru": "продавец",
+   "rate": "-15%"
+  },
+  "word:prospekt": {
+   "ru": "проспект",
+   "rate": "-15%"
+  },
+  "word:voskresenye": {
+   "ru": "воскресенье",
+   "rate": "-15%"
+  },
+  "word:pyatnitsa": {
+   "ru": "пятница",
+   "rate": "-15%"
+  },
+  "word:raz": {
+   "ru": "раз",
+   "rate": "-15%"
+  },
+  "word:razgovor": {
+   "ru": "разговор",
+   "rate": "-15%"
+  },
+  "word:roditeli": {
+   "ru": "родители",
+   "rate": "-15%"
+  },
+  "word:sreda": {
+   "ru": "среда",
+   "rate": "-15%"
+  },
+  "word:stantsiya": {
+   "ru": "станция",
+   "rate": "-15%"
+  },
+  "word:stroitel": {
+   "ru": "строитель",
+   "rate": "-15%"
+  },
+  "word:telefon": {
+   "ru": "телефон",
+   "rate": "-15%"
+  },
+  "word:universam": {
+   "ru": "универсам",
+   "rate": "-15%"
+  },
+  "word:fabrika": {
+   "ru": "фабрика",
+   "rate": "-15%"
+  },
+  "word:fakultet": {
+   "ru": "факультет",
+   "rate": "-15%"
+  },
+  "word:fizik": {
+   "ru": "физик",
+   "rate": "-15%"
+  },
+  "word:firma": {
+   "ru": "фирма",
+   "rate": "-15%"
+  },
+  "word:tsirk": {
+   "ru": "цирк",
+   "rate": "-15%"
+  },
+  "word:chetverg": {
+   "ru": "четверг",
+   "rate": "-15%"
+  },
+  "word:elektronika": {
+   "ru": "электроника",
+   "rate": "-15%"
+  },
+  "word:noch": {
+   "ru": "ночь",
+   "rate": "-15%"
+  },
+  "word:gostinyy-dvor": {
+   "ru": "Гостиный двор",
+   "rate": "-15%"
+  },
+  "word:gulyat": {
+   "ru": "гулять",
+   "rate": "-15%"
+  },
+  "word:zhit": {
+   "ru": "жить",
+   "rate": "-15%"
+  },
+  "word:zanimatsya": {
+   "ru": "заниматься",
+   "rate": "-15%"
+  },
+  "word:zvonit": {
+   "ru": "звонить",
+   "rate": "-15%"
+  },
+  "word:nahoditsya": {
+   "ru": "находиться",
+   "rate": "-15%"
+  },
+  "word:razgovarivat": {
+   "ru": "разговаривать",
+   "rate": "-15%"
+  },
+  "word:zimniy": {
+   "ru": "зимний",
+   "rate": "-15%"
+  },
+  "word:pervyy": {
+   "ru": "первый",
+   "rate": "-15%"
+  },
+  "word:podgotovitelnyy": {
+   "ru": "подготовительный",
+   "rate": "-15%"
+  },
+  "word:filologicheskiy": {
+   "ru": "филологический",
+   "rate": "-15%"
+  },
+  "word:vchera": {
+   "ru": "вчера",
+   "rate": "-15%"
+  },
+  "word:pozavchera": {
+   "ru": "позавчера",
+   "rate": "-15%"
+  },
+  "word:dnyom": {
+   "ru": "днём",
+   "rate": "-15%"
+  },
+  "word:nochyu": {
+   "ru": "ночью",
+   "rate": "-15%"
+  },
+  "word:zdes": {
+   "ru": "здесь",
+   "rate": "-15%"
+  },
+  "word:sleva": {
+   "ru": "слева",
+   "rate": "-15%"
+  },
+  "word:sprava": {
+   "ru": "справа",
+   "rate": "-15%"
+  },
+  "word:vnizu": {
+   "ru": "внизу",
+   "rate": "-15%"
+  },
+  "word:vverhu": {
+   "ru": "вверху",
+   "rate": "-15%"
+  },
+  "word:naverhu": {
+   "ru": "наверху",
+   "rate": "-15%"
+  },
+  "word:vperedi": {
+   "ru": "впереди",
+   "rate": "-15%"
+  },
+  "word:ranshe": {
+   "ru": "раньше",
+   "rate": "-15%"
+  },
+  "word:fizicheskiy": {
+   "ru": "физический",
+   "rate": "-15%"
+  },
+  "word:muzh": {
+   "ru": "муж",
+   "rate": "-15%"
+  },
+  "word:krovat": {
+   "ru": "кровать",
+   "rate": "-15%"
+  },
+  "word:nomer": {
+   "ru": "номер",
+   "rate": "-15%"
+  },
+  "word:lezhat": {
+   "ru": "лежать",
+   "rate": "-15%"
+  },
+  "word:viset": {
+   "ru": "висеть",
+   "rate": "-15%"
+  },
+  "word:sidet": {
+   "ru": "сидеть",
+   "rate": "-15%"
+  },
+  "word:polka": {
+   "ru": "полка",
+   "rate": "-15%"
+  },
+  "word:stena": {
+   "ru": "стена",
+   "rate": "-15%"
+  },
+  "word:ugol": {
+   "ru": "угол",
+   "rate": "-15%"
+  },
+  "word:kreslo": {
+   "ru": "кресло",
+   "rate": "-15%"
+  },
+  "word:udobnyy": {
+   "ru": "удобный",
+   "rate": "-15%"
+  },
+  "word:odezhda": {
+   "ru": "одежда",
+   "rate": "-15%"
+  },
+  "word:shapka": {
+   "ru": "шапка",
+   "rate": "-15%"
+  },
+  "word:sharf": {
+   "ru": "шарф",
+   "rate": "-15%"
+  },
+  "word:palto": {
+   "ru": "пальто",
+   "rate": "-15%"
+  },
+  "word:kostyum": {
+   "ru": "костюм",
+   "rate": "-15%"
+  },
+  "word:ili": {
+   "ru": "или",
+   "rate": "-15%"
+  },
+  "word:kafedra": {
+   "ru": "кафедра",
+   "rate": "-15%"
+  },
+  "word:zhenshchina": {
+   "ru": "женщина",
+   "rate": "-15%"
+  },
+  "word:magazin": {
+   "ru": "магазин",
+   "rate": "-15%"
+  },
+  "word:zadanie": {
+   "ru": "задание",
+   "rate": "-15%"
+  },
+  "word:izvinite": {
+   "ru": "извините",
+   "rate": "-15%"
+  },
+  "word:kuda": {
+   "ru": "куда",
+   "rate": "-15%"
+  },
+  "word:letom": {
+   "ru": "летом",
+   "rate": "-15%"
+  },
+  "word:poehat": {
+   "ru": "поехать",
+   "rate": "-15%"
+  },
+  "word:livan": {
+   "ru": "Ливан",
+   "rate": "-15%"
+  },
+  "word:peterburg": {
+   "ru": "Петербург",
+   "rate": "-15%"
+  },
+  "word:novosibirsk": {
+   "ru": "Новосибирск",
+   "rate": "-15%"
+  },
+  "word:admiralteystvo": {
+   "ru": "Адмиралтейство",
+   "rate": "-15%"
+  },
+  "word:ermitazh": {
+   "ru": "Эрмитаж",
+   "rate": "-15%"
+  },
+  "word:sem": {
+   "ru": "семь",
+   "rate": "-15%"
+  },
+  "word:vosem": {
+   "ru": "восемь",
+   "rate": "-15%"
+  },
+  "word:devyat": {
+   "ru": "девять",
+   "rate": "-15%"
+  },
+  "word:desyat": {
+   "ru": "десять",
+   "rate": "-15%"
+  },
+  "word:vtoroy": {
+   "ru": "второй",
+   "rate": "-15%"
+  },
+  "word:tretiy": {
+   "ru": "третий",
+   "rate": "-15%"
+  },
+  "word:chetvertyy": {
+   "ru": "четвёртый",
+   "rate": "-15%"
+  },
+  "word:pyatyy": {
+   "ru": "пятый",
+   "rate": "-15%"
+  },
+  "word:shestoy": {
+   "ru": "шестой",
+   "rate": "-15%"
+  },
+  "word:sedmoy": {
+   "ru": "седьмой",
+   "rate": "-15%"
+  },
+  "word:vosmoy": {
+   "ru": "восьмой",
+   "rate": "-15%"
+  },
+  "word:devyatyy": {
+   "ru": "девятый",
+   "rate": "-15%"
+  },
+  "word:desyatyy": {
+   "ru": "десятый",
+   "rate": "-15%"
+  },
+  "word:ponedelnik": {
+   "ru": "понедельник",
+   "rate": "-15%"
+  },
+  "word:vtornik": {
+   "ru": "вторник",
+   "rate": "-15%"
+  },
+  "word:nedelya": {
+   "ru": "неделя",
+   "rate": "-15%"
+  },
+  "word:minuta": {
+   "ru": "минута",
+   "rate": "-15%"
+  },
+  "word:chislo": {
+   "ru": "число",
+   "rate": "-15%"
+  },
+  "word:kotoryy": {
+   "ru": "который",
+   "rate": "-15%"
+  },
+  "word:skolko": {
+   "ru": "сколько",
+   "rate": "-15%"
+  },
+  "word:tyoplyy": {
+   "ru": "тёплый",
+   "rate": "-15%"
+  },
+  "word:zharkiy": {
+   "ru": "жаркий",
+   "rate": "-15%"
+  },
+  "word:holodnyy": {
+   "ru": "холодный",
+   "rate": "-15%"
+  },
+  "word:moroznyy": {
+   "ru": "морозный",
+   "rate": "-15%"
+  },
+  "word:solnechnyy": {
+   "ru": "солнечный",
+   "rate": "-15%"
+  },
+  "word:plohoy": {
+   "ru": "плохой",
+   "rate": "-15%"
+  },
+  "word:oblachnyy": {
+   "ru": "облачный",
+   "rate": "-15%"
+  },
+  "word:takoy": {
+   "ru": "такой",
+   "rate": "-15%"
+  },
+  "word:togda": {
+   "ru": "тогда",
+   "rate": "-15%"
+  },
+  "word:vostok": {
+   "ru": "восток",
+   "rate": "-15%"
+  },
+  "word:sever": {
+   "ru": "север",
+   "rate": "-15%"
+  },
+  "word:yug": {
+   "ru": "юг",
+   "rate": "-15%"
+  },
+  "word:zapad": {
+   "ru": "запад",
+   "rate": "-15%"
+  },
+  "word:severo-zapad": {
+   "ru": "северо-запад",
+   "rate": "-15%"
+  },
+  "word:glavnyy": {
+   "ru": "главный",
+   "rate": "-15%"
+  },
+  "word:serdtse": {
+   "ru": "сердце",
+   "rate": "-15%"
+  },
+  "word:nauchnyy": {
+   "ru": "научный",
+   "rate": "-15%"
+  },
+  "word:promyshlennyy": {
+   "ru": "промышленный",
+   "rate": "-15%"
+  },
+  "word:kulturnyy": {
+   "ru": "культурный",
+   "rate": "-15%"
+  },
+  "word:krupnyy": {
+   "ru": "крупный",
+   "rate": "-15%"
+  },
+  "word:reka": {
+   "ru": "река",
+   "rate": "-15%"
+  },
+  "word:samyy": {
+   "ru": "самый",
+   "rate": "-15%"
+  },
+  "word:yevropa": {
+   "ru": "Европа",
+   "rate": "-15%"
+  },
+  "word:aziya": {
+   "ru": "Азия",
+   "rate": "-15%"
+  },
+  "word:ural": {
+   "ru": "Урал",
+   "rate": "-15%"
+  },
+  "word:sibir": {
+   "ru": "Сибирь",
+   "rate": "-15%"
+  },
+  "word:internet": {
+   "ru": "Интернет",
+   "rate": "-15%"
+  },
+  "word:lyubov": {
+   "ru": "любовь",
+   "rate": "-15%"
+  },
+  "word:puteshestvie": {
+   "ru": "путешествие",
+   "rate": "-15%"
+  },
+  "word:priklyuchenie": {
+   "ru": "приключение",
+   "rate": "-15%"
+  },
+  "word:detektiv": {
+   "ru": "детектив",
+   "rate": "-15%"
+  },
+  "word:voleybol": {
+   "ru": "волейбол",
+   "rate": "-15%"
+  },
+  "word:dazhe": {
+   "ru": "даже",
+   "rate": "-15%"
+  },
+  "word:byvat": {
+   "ru": "бывать",
+   "rate": "-15%"
+  },
+  "word:zimoy": {
+   "ru": "зимой",
+   "rate": "-15%"
+  },
+  "word:katatsya": {
+   "ru": "кататься",
+   "rate": "-15%"
+  },
+  "word:lyzhi": {
+   "ru": "лыжи",
+   "rate": "-15%"
+  },
+  "word:konki": {
+   "ru": "коньки",
+   "rate": "-15%"
+  },
+  "word:velosiped": {
+   "ru": "велосипед",
+   "rate": "-15%"
+  },
+  "word:mechtat": {
+   "ru": "мечтать",
+   "rate": "-15%"
+  },
+  "word:kanikuly": {
+   "ru": "каникулы",
+   "rate": "-15%"
+  },
+  "word:spektakl": {
+   "ru": "спектакль",
+   "rate": "-15%"
+  },
+  "word:balet": {
+   "ru": "балет",
+   "rate": "-15%"
+  },
+  "word:divan": {
+   "ru": "диван",
+   "rate": "-15%"
+  },
+  "word:videomagnitofon": {
+   "ru": "видеомагнитофон",
+   "rate": "-15%"
+  },
+  "word:shahmaty": {
+   "ru": "шахматы",
+   "rate": "-15%"
+  },
+  "word:obychno": {
+   "ru": "обычно",
+   "rate": "-15%"
+  },
+  "word:nedavno": {
+   "ru": "недавно",
+   "rate": "-15%"
+  },
+  "sentence:privet": {
+   "ru": "Привет! Как дела?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:zdravstvuyte": {
+   "ru": "Здравствуйте! Как вас зовут?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:spasibo": {
+   "ru": "Спасибо большое!",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:pozhaluysta": {
+   "ru": "Дайте, пожалуйста, воду.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:dobroe-utro": {
+   "ru": "Доброе утро! Как вы?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:poka": {
+   "ru": "Пока! До завтра!",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:semya": {
+   "ru": "У меня большая семья.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:mama": {
+   "ru": "Мама дома.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:papa": {
+   "ru": "Папа работает в офисе.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:brat": {
+   "ru": "Это мой брат.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:sestra": {
+   "ru": "Моя сестра учится в школе.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:drug": {
+   "ru": "Он мой лучший друг.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:voda": {
+   "ru": "Я хочу воду.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:hleb": {
+   "ru": "Купи, пожалуйста, хлеб.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:moloko": {
+   "ru": "Я пью молоко утром.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:chay": {
+   "ru": "Я люблю зелёный чай.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:kofe": {
+   "ru": "Один кофе, пожалуйста.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:yabloko": {
+   "ru": "Это яблоко очень вкусное.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:myaso": {
+   "ru": "Я не ем мясо.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:dom": {
+   "ru": "Это мой дом.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:kniga": {
+   "ru": "Это интересная книга.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:stol": {
+   "ru": "Книга лежит на столе.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:okno": {
+   "ru": "Открой, пожалуйста, окно.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:gorod": {
+   "ru": "Москва — большой город.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:moskva": {
+   "ru": "Я живу в Москве.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:govorit": {
+   "ru": "Я говорю по-русски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:chitat": {
+   "ru": "Я читаю книгу.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:pisat": {
+   "ru": "Он пишет письмо.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:rabotat": {
+   "ru": "Где ты работаешь?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:uchitsya": {
+   "ru": "Я учусь в университете.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s01": {
+   "ru": "Это мама, это папа.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s02": {
+   "ru": "Мама там, а папа тут.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s03": {
+   "ru": "Это мама и папа.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s04": {
+   "ru": "Кто это? — Это мама.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s05": {
+   "ru": "Что это? — Это соус. А что это? — Это сок. Это соус и сок.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s06": {
+   "ru": "Кто это?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s07": {
+   "ru": "Это мама.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s08": {
+   "ru": "Это мама?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s09": {
+   "ru": "Да. Это она.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s10": {
+   "ru": "Что это?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s11": {
+   "ru": "Это сок.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s12": {
+   "ru": "А что это?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u01-s13": {
+   "ru": "Это соус.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s01": {
+   "ru": "Как вас зовут?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s02": {
+   "ru": "Как тебя зовут?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s03": {
+   "ru": "Как его зовут?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s04": {
+   "ru": "Как её зовут?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s05": {
+   "ru": "Друг стоит.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s06": {
+   "ru": "Вот стакан.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s07": {
+   "ru": "Когда урок?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s08": {
+   "ru": "Как вас зовут?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s09": {
+   "ru": "Настя.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s10": {
+   "ru": "Кто вы?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s11": {
+   "ru": "Музыкант. А вы?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s12": {
+   "ru": "Поэт.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s13": {
+   "ru": "Спасибо!",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s14": {
+   "ru": "Не за что!",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s15": {
+   "ru": "Как вас зовут? — Меня зовут Анна.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s16": {
+   "ru": "Как тебя зовут? — Меня зовут Аня.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s17": {
+   "ru": "Как его зовут? — Его зовут Антон.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u02-s18": {
+   "ru": "Как её зовут? — Её зовут Нина.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s01": {
+   "ru": "Я студент. Виктор и Андрей тоже студенты.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s02": {
+   "ru": "Чья это комната? — Это моя комната.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s03": {
+   "ru": "Как твоё имя? — Моё имя Анна.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s04": {
+   "ru": "Как твоя фамилия? — Моя фамилия Иванова.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s05": {
+   "ru": "Как твоё отчество? — Моё отчество Петровна.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s06": {
+   "ru": "Здравствуйте! Я ваш преподаватель. Меня зовут Сергей Петрович. Моя фамилия Иванов. А как вас зовут?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s07": {
+   "ru": "Меня зовут Андрей, а это мой друг Алексей.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s08": {
+   "ru": "Очень приятно. А как вас зовут?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s09": {
+   "ru": "Меня зовут Саша.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s10": {
+   "ru": "Познакомьтесь, пожалуйста. Это Кевин. Он студент-иностранец. А это Марина.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s11": {
+   "ru": "Очень приятно.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s12": {
+   "ru": "Я очень рада. А кто это?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s13": {
+   "ru": "Это мой друг. Его зовут Виктор.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s14": {
+   "ru": "Кто он?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s15": {
+   "ru": "Он тоже студент-иностранец.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s16": {
+   "ru": "Марина, вы студентка?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u03-s17": {
+   "ru": "Нет, я не студентка. Я аспирантка.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s01": {
+   "ru": "Чья это семья? — Это моя семья.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s02": {
+   "ru": "Чей это брат? — Это его брат.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s03": {
+   "ru": "Чьё это дерево? — Это твоё дерево.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s04": {
+   "ru": "Чья это аудитория? — Это наша аудитория.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s05": {
+   "ru": "Чьи это дети? — Это ваши дети.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s06": {
+   "ru": "Мы спрашиваем его.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s07": {
+   "ru": "Они изучают русский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s08": {
+   "ru": "Чья это ручка? Ваша?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s09": {
+   "ru": "Нет, не моя.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s10": {
+   "ru": "Читайте текст, пожалуйста!",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s11": {
+   "ru": "Хорошо, читаю.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s12": {
+   "ru": "Чьи это тетради?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s13": {
+   "ru": "Мои.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s14": {
+   "ru": "Что ты делаешь?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s15": {
+   "ru": "Я читаю.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s16": {
+   "ru": "Что студент делает?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s17": {
+   "ru": "Он читает.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s18": {
+   "ru": "Что студенты делают?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u04-s19": {
+   "ru": "Они читают.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s01": {
+   "ru": "Это газета. Нина читает газету.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s02": {
+   "ru": "Юлия хорошо читает текст.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s03": {
+   "ru": "Роман пишет упражнение, а потом проверяет его.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s04": {
+   "ru": "Как Виктор говорит по-русски? — Я думаю, что он хорошо говорит.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s05": {
+   "ru": "Что Нина читает?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s06": {
+   "ru": "Она читает газету.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s07": {
+   "ru": "Как Том читает текст?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s08": {
+   "ru": "Он хорошо читает.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s09": {
+   "ru": "Почему Кевин хорошо понимает текст?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s10": {
+   "ru": "Потому что он знает грамматику и все новые слова.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s11": {
+   "ru": "Владимир читает журнал?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s12": {
+   "ru": "Да, Владимир читает его.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s13": {
+   "ru": "Скажите, пожалуйста, когда перерыв?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u05-s14": {
+   "ru": "Сейчас.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s01": {
+   "ru": "Хуан — хороший студент.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s02": {
+   "ru": "Мария — хорошая студентка.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s03": {
+   "ru": "Костя — интересный человек. Он интересно пишет.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s04": {
+   "ru": "Нина любит петь и танцевать.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s05": {
+   "ru": "Денис хочет читать по-французски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s06": {
+   "ru": "Он уже может немного читать по-русски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s07": {
+   "ru": "Сегодня вечером Андрей будет смотреть фильм.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s08": {
+   "ru": "Здравствуйте!",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s09": {
+   "ru": "Доброе утро!",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s10": {
+   "ru": "Очень рад вас видеть.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s11": {
+   "ru": "Я тоже.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s12": {
+   "ru": "Как дела? Как жизнь? Как настроение?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s13": {
+   "ru": "Спасибо, хорошо. А как вы?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u06-s14": {
+   "ru": "Отлично.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s01": {
+   "ru": "Когда вы учили новые слова? — Вчера вечером.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s02": {
+   "ru": "Антон, где ты был вчера вечером? — Я был в клубе.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s03": {
+   "ru": "Какой день был вчера? — Вчера было воскресенье.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s04": {
+   "ru": "Куда ты поедешь летом? — Я поеду в Россию.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s05": {
+   "ru": "Скажите, пожалуйста, где здесь станция метро?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s06": {
+   "ru": "Извините, я не знаю, где она.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s07": {
+   "ru": "Алло!",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s08": {
+   "ru": "Здравствуйте! Это звонит Хуан. Скажите, пожалуйста, Нина дома?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s09": {
+   "ru": "Нет, она в университете.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s10": {
+   "ru": "Спасибо. До свидания.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s11": {
+   "ru": "Санкт-Петербург — интересный город. Посмотри, Хуан, какие здесь красивые здания!",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s12": {
+   "ru": "Денис, скажи, пожалуйста, какая это улица?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s13": {
+   "ru": "Это Невский проспект.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s14": {
+   "ru": "Скажи, пожалуйста, какое это здание?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s15": {
+   "ru": "Это Зимний дворец. Здесь находится музей Эрмитаж.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s16": {
+   "ru": "Очень красивое здание. А где Адмиралтейство?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s17": {
+   "ru": "Вот оно.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s18": {
+   "ru": "Где Дмитрий жил раньше? Где он учился? — Раньше он жил в Москве и учился там в школе.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s19": {
+   "ru": "Где он живёт сейчас? Где он учится? — Сейчас он живёт в Новосибирске и учится в университете на физическом факультете.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s20": {
+   "ru": "Что он изучает? — Он изучает математику и физику.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s21": {
+   "ru": "Где живут его родители? Кто они? — Его родители живут в Москве. Отец и мать — пенсионеры.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s22": {
+   "ru": "Где они работали раньше? — Отец работал в метро, а мать работала на почте.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s23": {
+   "ru": "Где живёт Ольга? — Ольга живёт в деревне.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u07-s24": {
+   "ru": "Где учатся дети Ольги? — Они учатся в школе.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s01": {
+   "ru": "Какая сегодня погода? — Сегодня хорошая погода.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s02": {
+   "ru": "Какой сегодня день? — Сегодня понедельник.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s03": {
+   "ru": "Какое сегодня число? — Сегодня десятое.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s04": {
+   "ru": "Что ты делаешь? — Я перевожу текст.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s05": {
+   "ru": "Здравствуйте! Я ваш преподаватель. Меня зовут Сергей Петрович. Моя фамилия Иванов. А как вас зовут?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s06": {
+   "ru": "Меня зовут Симон, а это мой друг Роже.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s07": {
+   "ru": "Очень приятно.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s08": {
+   "ru": "Санкт-Петербург — интересный город. Посмотри, Хуан, какие здесь красивые здания!",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s09": {
+   "ru": "Денис, скажи, пожалуйста, какая это улица?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s10": {
+   "ru": "Это Невский проспект. А это Дворцовая площадь.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s11": {
+   "ru": "Скажи, пожалуйста, какое это здание?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s12": {
+   "ru": "Это Зимний дворец. Здесь находится музей Эрмитаж.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s13": {
+   "ru": "Очень красивое здание. А где Адмиралтейство?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s14": {
+   "ru": "Вот оно.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s15": {
+   "ru": "Скажите, пожалуйста, сколько здесь человек?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "sentence:u08-s16": {
+   "ru": "Здесь пять человек.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p01-s01": {
+   "ru": "Вот карта.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p01-s02": {
+   "ru": "Это Россия.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p01-s03": {
+   "ru": "Россия — моя страна.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p01-s04": {
+   "ru": "Это Москва, её столица, её центр.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p01-s05": {
+   "ru": "А это Санкт-Петербург.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p01-s06": {
+   "ru": "Это мой город.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p01-s07": {
+   "ru": "Это мой дом.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p02-s01": {
+   "ru": "Денис — студент.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p02-s02": {
+   "ru": "Нина — студентка.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p02-s03": {
+   "ru": "Денис и Нина — студенты.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p02-s04": {
+   "ru": "Сергей Петрович — преподаватель.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p02-s05": {
+   "ru": "Виктор Иванович — тоже преподаватель.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u03-p02-s06": {
+   "ru": "Сергей Петрович и Виктор Иванович — преподаватели.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p01-s01": {
+   "ru": "Это наше общежитие.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p01-s02": {
+   "ru": "Сейчас Женя изучает русский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p01-s03": {
+   "ru": "Он читает текст и рассказывает его.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p01-s04": {
+   "ru": "Он пишет упражнение, проверяет его и исправляет ошибки.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p01-s05": {
+   "ru": "Потом он повторяет слова.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p01-s06": {
+   "ru": "Виктор изучает математику.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p01-s07": {
+   "ru": "Он читает учебник и решает задачи.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p01-s08": {
+   "ru": "Алексей и Андрей отдыхают.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p01-s09": {
+   "ru": "Алексей слушает музыку, а Андрей читает статью.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s01": {
+   "ru": "Это наш университет.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s02": {
+   "ru": "Вот наша аудитория.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s03": {
+   "ru": "Это мы, а это наша преподавательница.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s04": {
+   "ru": "Её зовут Елена Ивановна.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s05": {
+   "ru": "Мы изучаем русский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s06": {
+   "ru": "Елена Ивановна объясняет грамматику.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s07": {
+   "ru": "Мы внимательно слушаем.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s08": {
+   "ru": "Мы хорошо её понимаем, потому что Елена Ивановна объясняет громко и медленно.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s09": {
+   "ru": "Потом она спрашивает, а мы отвечаем.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s10": {
+   "ru": "Мы отвечаем сначала тихо и медленно, а потом громко и быстро.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s11": {
+   "ru": "Мы отвечаем правильно, потому что мы хорошо понимаем грамматику.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s12": {
+   "ru": "Потом Елена Ивановна медленно читает текст, а мы пишем диктант.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s13": {
+   "ru": "Мы пишем правильно и красиво, потому что хорошо знаем все слова.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p02-s14": {
+   "ru": "Потом Елена Ивановна проверяет диктант и исправляет ошибки.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p03-s01": {
+   "ru": "Хуан давно изучает русский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p03-s02": {
+   "ru": "Он уже хорошо говорит по-русски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p03-s03": {
+   "ru": "Нина давно изучает английский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p03-s04": {
+   "ru": "Она неплохо говорит по-английски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p03-s05": {
+   "ru": "Виктор и Наташа изучают французский язык только месяц.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p03-s06": {
+   "ru": "Они немного говорят по-французски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p03-s07": {
+   "ru": "Игорь изучает испанский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p03-s08": {
+   "ru": "Он плохо говорит по-испански.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p03-s09": {
+   "ru": "Антон изучает немецкий язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p03-s10": {
+   "ru": "Он совсем не говорит по-немецки.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p03-s11": {
+   "ru": "Ахмед прекрасно говорит по-арабски, потому что арабский язык — это его родной язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p04-s01": {
+   "ru": "Джон — американец.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p04-s02": {
+   "ru": "Он инженер, но сейчас он изучает русский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p04-s03": {
+   "ru": "Джон любит русский язык и литературу.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p04-s04": {
+   "ru": "Его любимый русский писатель — Фёдор Достоевский.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p04-s05": {
+   "ru": "Джон много читает по-русски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p04-s06": {
+   "ru": "Он изучает русский язык только год, но уже хорошо понимает по-русски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p04-s07": {
+   "ru": "Каждый день он пишет упражнения, учит слова и грамматику, читает, переводит и рассказывает тексты, слушает магнитофон и смотрит русские фильмы.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p04-s08": {
+   "ru": "Джон много говорит по-русски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p04-s09": {
+   "ru": "Его русский друг — Виктор Никитин.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p04-s10": {
+   "ru": "Они вместе говорят по-русски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p04-s11": {
+   "ru": "Джон говорит ещё плохо, неправильно, но Виктор понимает его.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u05-p04-s12": {
+   "ru": "Так Джон изучает русский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p01-s01": {
+   "ru": "Том — студент-иностранец.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p01-s02": {
+   "ru": "Это умный и интересный человек.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p01-s03": {
+   "ru": "Он хорошо учится.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p01-s04": {
+   "ru": "Сейчас он изучает русский язык, математику и физику.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p01-s05": {
+   "ru": "Его друг Виктор — весёлый и добрый человек.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p01-s06": {
+   "ru": "Он хорошо играет в футбол, хорошо поёт и танцует.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p01-s07": {
+   "ru": "Том и Виктор учатся вместе.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s01": {
+   "ru": "Денис Андреев — студент-филолог.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s02": {
+   "ru": "Это серьёзный, умный и интересный человек.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s03": {
+   "ru": "Он изучает английский язык и литературу.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s04": {
+   "ru": "Он хорошо учится.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s05": {
+   "ru": "Денис много читает.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s06": {
+   "ru": "Он любит читать английские стихи.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s07": {
+   "ru": "Денис не только читает стихи, но и переводит их на русский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s08": {
+   "ru": "Его любимый английский писатель — Вильям Шекспир.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s09": {
+   "ru": "Сейчас Денис изучает ещё и французский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s10": {
+   "ru": "Он хочет читать французские книги и переводить их на русский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s11": {
+   "ru": "Денис уже может немного говорить и писать по-французски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s12": {
+   "ru": "Его подруга Нина — красивая девушка.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s13": {
+   "ru": "Она тоже изучает английский язык, но учится не очень хорошо.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s14": {
+   "ru": "Преподаватели говорят, что Нина не любит учиться.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s15": {
+   "ru": "Но Нина — хорошая спортсменка.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s16": {
+   "ru": "Она хорошо играет в теннис.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s17": {
+   "ru": "А ещё Нина любит петь, танцевать.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p02-s18": {
+   "ru": "Она хорошо поёт и танцует.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s01": {
+   "ru": "Вот наша студенческая группа.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s02": {
+   "ru": "Это мои друзья Андрей, Миша и Саша.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s03": {
+   "ru": "Мы вместе изучаем китайский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s04": {
+   "ru": "Андрей — умный студент.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s05": {
+   "ru": "Он хорошо учится.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s06": {
+   "ru": "Он хочет хорошо знать китайский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s07": {
+   "ru": "Андрей уже неплохо говорит и пишет по-китайски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s08": {
+   "ru": "Он каждый день читает китайские газеты и журналы и уже много понимает.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s09": {
+   "ru": "Иногда Андрей читает статью по-китайски, а потом переводит её.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s10": {
+   "ru": "Миша — добрый и весёлый человек.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s11": {
+   "ru": "Он любит петь и танцевать, слушать музыку и играть в футбол, но он не любит учиться.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s12": {
+   "ru": "Он говорит по-китайски много, но неправильно.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s13": {
+   "ru": "Преподаватель часто исправляет его.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s14": {
+   "ru": "Преподаватель говорит, что Миша делает ошибки, потому что он невнимательный и несерьёзный студент.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s15": {
+   "ru": "Это правда.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s16": {
+   "ru": "Миша — несерьёзный человек.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s17": {
+   "ru": "Он любит шутки и анекдоты.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s18": {
+   "ru": "Мой друг Саша — очень серьёзный человек.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s19": {
+   "ru": "Он читает китайские тексты, изучает слова и грамматику, но ещё плохо говорит и пишет по-китайски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s20": {
+   "ru": "Саша не поёт и не играет в футбол.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s21": {
+   "ru": "Миша говорит, что Саша — неинтересный человек, но это не так.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s22": {
+   "ru": "Саша очень много знает, потому что он много читает.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s23": {
+   "ru": "Он не играет в футбол, не поёт и не танцует, потому что он весь день учится.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s24": {
+   "ru": "А меня зовут Виктор.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s25": {
+   "ru": "Я люблю смотреть телевизор и слушать радио.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s26": {
+   "ru": "Я люблю читать книги и играть в футбол.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s27": {
+   "ru": "Я люблю петь и танцевать.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s28": {
+   "ru": "Я тоже каждый день изучаю китайский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s29": {
+   "ru": "Я уже могу немного говорить и писать по-китайски, но ещё плохо понимаю, что говорят китайские люди.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u06-p03-s30": {
+   "ru": "Я очень хорошо понимаю, только когда они говорят: «Здравствуйте!», «Добрый день!», «Как дела?», «Как настроение?» и «До свидания!»",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p01-s01": {
+   "ru": "Дмитрий Антонов — москвич.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p01-s02": {
+   "ru": "Москва — его родной город.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p01-s03": {
+   "ru": "Его родители живут в Москве.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p01-s04": {
+   "ru": "Дмитрий — студент-физик.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p01-s05": {
+   "ru": "Сейчас он живёт не в Москве, а в Новосибирске.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p01-s06": {
+   "ru": "Он учится там в университете.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s01": {
+   "ru": "Дмитрий Антонов раньше жил в Москве и учился там в школе.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s02": {
+   "ru": "Он хорошо знает Москву и любит её.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s03": {
+   "ru": "А сейчас Дмитрий живёт не в Москве, а в Новосибирске.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s04": {
+   "ru": "Он учится в университете на физическом факультете.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s05": {
+   "ru": "Он изучает математику и физику.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s06": {
+   "ru": "Семья Дмитрия живёт в Москве.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s07": {
+   "ru": "Его отец раньше работал в метро, а сейчас он не работает.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s08": {
+   "ru": "Он пенсионер.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s09": {
+   "ru": "Мать Дмитрия раньше работала на почте.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s10": {
+   "ru": "Сейчас она тоже пенсионерка.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s11": {
+   "ru": "Сестра Дмитрия Ольга живёт не в городе, а в деревне.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s12": {
+   "ru": "Она и её муж Виктор — агрономы.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s13": {
+   "ru": "Их сын и дочь не работают.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s14": {
+   "ru": "Они ещё маленькие.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p02-s15": {
+   "ru": "Они учатся в школе.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s01": {
+   "ru": "Мы студенты.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s02": {
+   "ru": "Мы живём в общежитии.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s03": {
+   "ru": "Наше общежитие находится на улице Шевченко в доме номер двадцать пять.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s04": {
+   "ru": "Вот наша комната.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s05": {
+   "ru": "Это моя кровать, а это кровать Хуана.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s06": {
+   "ru": "Слева стол и два стула.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s07": {
+   "ru": "На столе стоит лампа и лежат наши тетради.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s08": {
+   "ru": "Справа на стене висит полка, а на полке стоят наши учебники.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s09": {
+   "ru": "А это удобное старое кресло.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s10": {
+   "ru": "Здесь сидит мой друг Хуан, когда слушает радио, смотрит телевизор или читает книгу.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s11": {
+   "ru": "Раньше это кресло стояло в углу, а сейчас в углу стоит шкаф.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s12": {
+   "ru": "В шкафу находится наша одежда: шапка, шарфы, пальто, костюмы, рубашки.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s13": {
+   "ru": "На шкафу лежат книги.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p03-s14": {
+   "ru": "Наша комната не большая, но очень удобная.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s01": {
+   "ru": "Сергей Петрович Иванов — преподаватель русского языка.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s02": {
+   "ru": "Он работает в университете на кафедре русского языка.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s03": {
+   "ru": "А это его иностранные студенты Ахмед, Салех и Ибрагим.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s04": {
+   "ru": "Они учатся в университете на подготовительном факультете.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s05": {
+   "ru": "Они изучают русский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s06": {
+   "ru": "Каждый день они учат слова и грамматику, читают и рассказывают тексты, пишут упражнения.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s07": {
+   "ru": "Они хорошо учатся и уже немного говорят по-русски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s08": {
+   "ru": "Они хотят хорошо знать русский язык, потому что они хотят учиться в России.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s09": {
+   "ru": "Сегодня Сергей Петрович не работает.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s10": {
+   "ru": "Он дома.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s11": {
+   "ru": "А это его жена.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s12": {
+   "ru": "Её зовут Наталья Андреевна.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s13": {
+   "ru": "Наталья Андреевна — артистка.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s14": {
+   "ru": "Она работает в театре.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s15": {
+   "ru": "Наталья Андреевна — умная и весёлая женщина.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p04-s16": {
+   "ru": "Она хорошо танцует и поёт.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s01": {
+   "ru": "Меня зовут Шакиб.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s02": {
+   "ru": "Я — студент-иностранец.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s03": {
+   "ru": "Раньше я жил в Ливане.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s04": {
+   "ru": "Там я учился в школе.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s05": {
+   "ru": "Сейчас я живу в Петербурге и учусь в университете на подготовительном курсе.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s06": {
+   "ru": "Я изучаю русский язык.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s07": {
+   "ru": "Я много говорю, читаю и пишу по-русски.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s08": {
+   "ru": "Я делаю домашнее задание, учу слова и грамматику, рассказываю тексты, пишу упражнения.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s09": {
+   "ru": "Я хочу хорошо знать русский язык, потому что я хочу учиться в России.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s10": {
+   "ru": "Я занимаюсь каждый день: утром в аудитории, а вечером дома.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s11": {
+   "ru": "Я отдыхаю только в воскресенье.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s12": {
+   "ru": "Вчера было воскресенье.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s13": {
+   "ru": "Утром я был в музее.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s14": {
+   "ru": "Днём я гулял.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s15": {
+   "ru": "Я был на Невском проспекте.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s16": {
+   "ru": "Это очень красивый проспект.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s17": {
+   "ru": "Я был в магазине «Гостиный двор».",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s18": {
+   "ru": "Вечером я был в общежитии, читал учебник, повторял слова, учил текст.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u07-p05-s19": {
+   "ru": "Потом я смотрел телевизор и слушал музыку.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p01-s01": {
+   "ru": "Россия — красивая страна, которая находится на востоке Европы и на севере Азии.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p01-s02": {
+   "ru": "Москва — главный город России, её столица.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p01-s03": {
+   "ru": "Русские люди говорят, что Москва — это сердце России.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p01-s04": {
+   "ru": "На северо-западе России находится Санкт-Петербург.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p01-s05": {
+   "ru": "Это большой и красивый город, культурный, научный и промышленный центр страны.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p01-s06": {
+   "ru": "На севере находятся крупные города Мурманск и Архангельск, на юге — Воронеж, Краснодар и Ростов-на-Дону.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p01-s07": {
+   "ru": "Самые крупные города на реке Волге — Нижний Новгород, Казань, Самара и Волгоград, на Урале — Екатеринбург и Челябинск, в Сибири — Омск и Новосибирск.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p01-s08": {
+   "ru": "На востоке России самый крупный город — Владивосток, а на западе — Калининград.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s01": {
+   "ru": "В свободное время я люблю работать на компьютере.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s02": {
+   "ru": "Я работаю в Интернете.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s03": {
+   "ru": "А ещё я много читаю.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s04": {
+   "ru": "Я читаю о любви, о путешествиях и приключениях.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s05": {
+   "ru": "Иногда читаю детективы.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s06": {
+   "ru": "Я люблю спорт и танцы.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s07": {
+   "ru": "Я играю в теннис, в волейбол и даже в футбол.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s08": {
+   "ru": "Я часто бываю на дискотеках.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s09": {
+   "ru": "Зимой я катаюсь на лыжах и коньках, а летом на велосипеде.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s10": {
+   "ru": "Сейчас я мечтаю о каникулах.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s11": {
+   "ru": "В каникулы я буду каждый день танцевать на дискотеке.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s12": {
+   "ru": "Как я провожу свободное время?",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s13": {
+   "ru": "Обычно я лежу на диване и смотрю телевизор или видеомагнитофон.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s14": {
+   "ru": "Очень люблю смотреть футбол.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s15": {
+   "ru": "Иногда приходит мой друг Олег, и мы играем в шахматы.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s16": {
+   "ru": "Я часто бываю на спектаклях.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s17": {
+   "ru": "Недавно я была в Мариинском театре и смотрела балет «Лебединое озеро».",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s18": {
+   "ru": "Часто бываю в музеях на выставках.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s19": {
+   "ru": "В это воскресенье я была в Эрмитаже.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s20": {
+   "ru": "Очень красивый музей!",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s21": {
+   "ru": "Я люблю Петербург.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s22": {
+   "ru": "Я часто гуляю в его садах и парках.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s23": {
+   "ru": "Я люблю его улицы, здания, мосты.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s24": {
+   "ru": "Очень люблю Невский проспект.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s25": {
+   "ru": "Люблю реку Неву.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "passage:u08-p02-s26": {
+   "ru": "Люблю стоять на мосту и смотреть на город.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:name-term": {
+   "ru": "Краткая форма.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:sur1m": {
+   "ru": "Петров",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:sur1f": {
+   "ru": "Петрова",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:sur1e": {
+   "ru": "Иванов, Иванова",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:sur2m": {
+   "ru": "Никитин",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:sur2f": {
+   "ru": "Никитина",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:sur2e": {
+   "ru": "Пушкин, Пушкина",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:sur3m": {
+   "ru": "Достоевский",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:sur3f": {
+   "ru": "Достоевская",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:sur3e": {
+   "ru": "Чайковский, Чайковская",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat1m": {
+   "ru": "ович, евич",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat1f": {
+   "ru": "овна, евна",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat1e": {
+   "ru": "Иван, Иванович, Ивановна",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat2m": {
+   "ru": "ович",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat2f": {
+   "ru": "овна",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat2e": {
+   "ru": "Пётр, Петрович, Петровна",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat3m": {
+   "ru": "евич, ич",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat3f": {
+   "ru": "евна, ична",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat3e": {
+   "ru": "Сергей, Сергеевич, Сергеевна. Андрей, Андреевич, Андреевна",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat4m": {
+   "ru": "ич",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat4f": {
+   "ru": "ична",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat4e": {
+   "ru": "Илья, Ильич, Ильинична. Никита, Никитич, Никитична",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat5m": {
+   "ru": "айлович",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat5f": {
+   "ru": "айловна",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:pat5e": {
+   "ru": "Михаил, Михайлович, Михайловна",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:reg1": {
+   "ru": "Строго официальные",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:reg2": {
+   "ru": "Нейтрально-официальные",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:reg3": {
+   "ru": "Нейтральные, дружеские",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:reg4": {
+   "ru": "Фамильярно-дружеские",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:reg5": {
+   "ru": "Уменьшительно-ласкательные",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk1a": {
+   "ru": "Ирина",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk1b": {
+   "ru": "Ира",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk1c": {
+   "ru": "Ирка",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk1d": {
+   "ru": "Ирочка",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk2a": {
+   "ru": "Сергей",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk2b": {
+   "ru": "Серёжа",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk2c": {
+   "ru": "Серёжка",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk2d": {
+   "ru": "Серёженька",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk3a": {
+   "ru": "Елена",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk3b": {
+   "ru": "Лена",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk3c": {
+   "ru": "Ленка",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk3d": {
+   "ru": "Леночка",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk4a": {
+   "ru": "Иван",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk4b": {
+   "ru": "Ваня",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk4c": {
+   "ru": "Ванька",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk4d": {
+   "ru": "Ванечка",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk5a": {
+   "ru": "Мария",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk5b": {
+   "ru": "Маша",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk5c": {
+   "ru": "Машка",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk5d": {
+   "ru": "Машенька",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk6a": {
+   "ru": "Дмитрий",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk6b": {
+   "ru": "Дима",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk6c": {
+   "ru": "Димка",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk6d": {
+   "ru": "Димочка",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk7a": {
+   "ru": "Ольга",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk7b": {
+   "ru": "Оля",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk7c": {
+   "ru": "Олька",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk7d": {
+   "ru": "Оленька",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk8a": {
+   "ru": "Николай",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk8b": {
+   "ru": "Коля",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk8c": {
+   "ru": "Колька",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk8d": {
+   "ru": "Коленька",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk9a": {
+   "ru": "Андрей",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk9b": {
+   "ru": "Андрюша",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk9c": {
+   "ru": "Андрюшка",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk9d": {
+   "ru": "Андрюшенька",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk10a": {
+   "ru": "Марина",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk10b": {
+   "ru": "Мариша",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:nk10d": {
+   "ru": "Мариночка",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:chr1": {
+   "ru": "Сергей Петрович Иванов",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:chr2": {
+   "ru": "Виктор Иванович",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:chr3": {
+   "ru": "Елена Ивановна",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:chr4": {
+   "ru": "Наталья Андреевна",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:chr5": {
+   "ru": "Денис Андреев, Нина Петрова, Евгений Волков",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:chr6": {
+   "ru": "Виктор Никитин",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:chr7": {
+   "ru": "Настя, Аня, Саша, Миша, Женя",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:chr8": {
+   "ru": "Фёдор Достоевский",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:names-ex01": {
+   "ru": "Нашего преподавателя зовут Сергей Петрович Иванов.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:names-ex02": {
+   "ru": "Студенты называют его Сергей Петрович.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:names-ex03": {
+   "ru": "Дома жена зовёт его Серёжа.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:names-ex04": {
+   "ru": "Господин Иванов, ваш паспорт, пожалуйста.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:names-ex05": {
+   "ru": "Ирина Сергеевна объясняет грамматику.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:names-ex06": {
+   "ru": "Маша и Ваня — друзья, они зовут друг друга Маша и Ваня.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-l01": {
+   "ru": "Расцветали яблони и груши,",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-l02": {
+   "ru": "Поплыли туманы над рекой.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-l03": {
+   "ru": "Выходила на берег Катюша,",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-l04": {
+   "ru": "На высокий берег на крутой.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-l05": {
+   "ru": "Выходила, песню заводила",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-l06": {
+   "ru": "Про степного сизого орла,",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-l07": {
+   "ru": "Про того, которого любила,",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-l08": {
+   "ru": "Про того, чьи письма берегла.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v01": {
+   "ru": "расцветать, расцвести",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v02": {
+   "ru": "яблоня",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v03": {
+   "ru": "груша",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v04": {
+   "ru": "плыть, поплыть",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v05": {
+   "ru": "туман",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v06": {
+   "ru": "над",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v07": {
+   "ru": "берег",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v08": {
+   "ru": "крутой",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v09": {
+   "ru": "заводить, завести",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v10": {
+   "ru": "про",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v11": {
+   "ru": "степь, степной",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v12": {
+   "ru": "сизый",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v13": {
+   "ru": "орёл",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:kat-v14": {
+   "ru": "беречь",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-l01": {
+   "ru": "Если жизнь тебя обманет,",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-l02": {
+   "ru": "Не печалься, не сердись!",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-l03": {
+   "ru": "В день уныния смирись:",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-l04": {
+   "ru": "День веселья, верь, настанет.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-l05": {
+   "ru": "Сердце в будущем живёт;",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-l06": {
+   "ru": "Настоящее уныло:",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-l07": {
+   "ru": "Всё мгновенно, всё пройдёт;",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-l08": {
+   "ru": "Что пройдёт, то будет мило.",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-v01": {
+   "ru": "обманывать, обмануть",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-v02": {
+   "ru": "печалиться",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-v03": {
+   "ru": "сердиться",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-v04": {
+   "ru": "смириться, смиряться",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-v05": {
+   "ru": "верить",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-v06": {
+   "ru": "настать, наставать",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-v07": {
+   "ru": "уныние, унылый",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-v08": {
+   "ru": "веселье",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-v09": {
+   "ru": "будущее, настоящее",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-v10": {
+   "ru": "мгновенный, мгновенье",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-v11": {
+   "ru": "проходить, пройти",
+   "rate": "-10%",
+   "timing": true
+  },
+  "extra:push-v12": {
+   "ru": "милый",
+   "rate": "-10%",
+   "timing": true
+  }
+ }
+}

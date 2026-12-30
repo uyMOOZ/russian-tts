@@ -1,0 +1,28 @@
+{
+ "id": "u05-s02",
+ "text": "Юлия хорошо читает текст.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Юлия",
+   "offset_ms": 100,
+   "duration_ms": 569
+  },
+  {
+   "word": "хорошо",
+   "offset_ms": 669,
+   "duration_ms": 458
+  },
+  {
+   "word": "читает",
+   "offset_ms": 1128,
+   "duration_ms": 500
+  },
+  {
+   "word": "текст",
+   "offset_ms": 1628,
+   "duration_ms": 708
+  }
+ ]
+}

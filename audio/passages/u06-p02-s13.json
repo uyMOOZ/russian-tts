@@ -1,0 +1,58 @@
+{
+ "id": "u06-p02-s13",
+ "text": "Она тоже изучает английский язык, но учится не очень хорошо.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Она",
+   "offset_ms": 100,
+   "duration_ms": 347
+  },
+  {
+   "word": "тоже",
+   "offset_ms": 447,
+   "duration_ms": 319
+  },
+  {
+   "word": "изучает",
+   "offset_ms": 767,
+   "duration_ms": 500
+  },
+  {
+   "word": "английский",
+   "offset_ms": 1267,
+   "duration_ms": 528
+  },
+  {
+   "word": "язык",
+   "offset_ms": 1794,
+   "duration_ms": 417
+  },
+  {
+   "word": "но",
+   "offset_ms": 2475,
+   "duration_ms": 250
+  },
+  {
+   "word": "учится",
+   "offset_ms": 2725,
+   "duration_ms": 417
+  },
+  {
+   "word": "не",
+   "offset_ms": 3142,
+   "duration_ms": 139
+  },
+  {
+   "word": "очень",
+   "offset_ms": 3281,
+   "duration_ms": 292
+  },
+  {
+   "word": "хорошо",
+   "offset_ms": 3572,
+   "duration_ms": 611
+  }
+ ]
+}

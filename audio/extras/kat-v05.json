@@ -1,0 +1,13 @@
+{
+ "id": "kat-v05",
+ "text": "туман",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "туман",
+   "offset_ms": 100,
+   "duration_ms": 667
+  }
+ ]
+}

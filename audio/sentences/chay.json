@@ -1,0 +1,28 @@
+{
+ "id": "chay",
+ "text": "Я люблю зелёный чай.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 333
+  },
+  {
+   "word": "люблю",
+   "offset_ms": 433,
+   "duration_ms": 417
+  },
+  {
+   "word": "зелёный",
+   "offset_ms": 850,
+   "duration_ms": 472
+  },
+  {
+   "word": "чай",
+   "offset_ms": 1322,
+   "duration_ms": 542
+  }
+ ]
+}

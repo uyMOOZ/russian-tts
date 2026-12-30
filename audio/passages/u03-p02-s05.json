@@ -1,0 +1,28 @@
+{
+ "id": "u03-p02-s05",
+ "text": "Виктор Иванович — тоже преподаватель.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Виктор",
+   "offset_ms": 100,
+   "duration_ms": 556
+  },
+  {
+   "word": "Иванович",
+   "offset_ms": 656,
+   "duration_ms": 764
+  },
+  {
+   "word": "тоже",
+   "offset_ms": 1642,
+   "duration_ms": 333
+  },
+  {
+   "word": "преподаватель",
+   "offset_ms": 1975,
+   "duration_ms": 986
+  }
+ ]
+}

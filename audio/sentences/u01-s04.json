@@ -1,0 +1,28 @@
+{
+ "id": "u01-s04",
+ "text": "Кто это? — Это мама.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Кто",
+   "offset_ms": 100,
+   "duration_ms": 361
+  },
+  {
+   "word": "это",
+   "offset_ms": 461,
+   "duration_ms": 542
+  },
+  {
+   "word": "Это",
+   "offset_ms": 2036,
+   "duration_ms": 375
+  },
+  {
+   "word": "мама",
+   "offset_ms": 2411,
+   "duration_ms": 569
+  }
+ ]
+}

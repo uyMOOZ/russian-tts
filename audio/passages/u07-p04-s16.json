@@ -1,0 +1,33 @@
+{
+ "id": "u07-p04-s16",
+ "text": "Она хорошо танцует и поёт.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Она",
+   "offset_ms": 100,
+   "duration_ms": 375
+  },
+  {
+   "word": "хорошо",
+   "offset_ms": 475,
+   "duration_ms": 458
+  },
+  {
+   "word": "танцует",
+   "offset_ms": 933,
+   "duration_ms": 750
+  },
+  {
+   "word": "и",
+   "offset_ms": 1683,
+   "duration_ms": 97
+  },
+  {
+   "word": "поёт",
+   "offset_ms": 1781,
+   "duration_ms": 681
+  }
+ ]
+}

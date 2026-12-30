@@ -1,0 +1,43 @@
+{
+ "id": "u06-p02-s14",
+ "text": "Преподаватели говорят, что Нина не любит учиться.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Преподаватели",
+   "offset_ms": 100,
+   "duration_ms": 861
+  },
+  {
+   "word": "говорят",
+   "offset_ms": 961,
+   "duration_ms": 514
+  },
+  {
+   "word": "что",
+   "offset_ms": 1767,
+   "duration_ms": 306
+  },
+  {
+   "word": "Нина",
+   "offset_ms": 2072,
+   "duration_ms": 333
+  },
+  {
+   "word": "не",
+   "offset_ms": 2406,
+   "duration_ms": 125
+  },
+  {
+   "word": "любит",
+   "offset_ms": 2531,
+   "duration_ms": 319
+  },
+  {
+   "word": "учиться",
+   "offset_ms": 2850,
+   "duration_ms": 722
+  }
+ ]
+}

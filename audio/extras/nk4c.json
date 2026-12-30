@@ -1,0 +1,13 @@
+{
+ "id": "nk4c",
+ "text": "Ванька",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Ванька",
+   "offset_ms": 100,
+   "duration_ms": 819
+  }
+ ]
+}

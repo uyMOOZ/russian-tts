@@ -1,0 +1,38 @@
+{
+ "id": "chr5",
+ "text": "Денис Андреев, Нина Петрова, Евгений Волков",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Денис",
+   "offset_ms": 100,
+   "duration_ms": 569
+  },
+  {
+   "word": "Андреев",
+   "offset_ms": 669,
+   "duration_ms": 722
+  },
+  {
+   "word": "Нина",
+   "offset_ms": 1642,
+   "duration_ms": 333
+  },
+  {
+   "word": "Петрова",
+   "offset_ms": 1975,
+   "duration_ms": 514
+  },
+  {
+   "word": "Евгений",
+   "offset_ms": 2683,
+   "duration_ms": 542
+  },
+  {
+   "word": "Волков",
+   "offset_ms": 3225,
+   "duration_ms": 667
+  }
+ ]
+}

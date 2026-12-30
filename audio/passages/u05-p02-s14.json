@@ -1,0 +1,48 @@
+{
+ "id": "u05-p02-s14",
+ "text": "Потом Елена Ивановна проверяет диктант и исправляет ошибки.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Потом",
+   "offset_ms": 100,
+   "duration_ms": 417
+  },
+  {
+   "word": "Елена",
+   "offset_ms": 517,
+   "duration_ms": 500
+  },
+  {
+   "word": "Ивановна",
+   "offset_ms": 1017,
+   "duration_ms": 569
+  },
+  {
+   "word": "проверяет",
+   "offset_ms": 1586,
+   "duration_ms": 500
+  },
+  {
+   "word": "диктант",
+   "offset_ms": 2086,
+   "duration_ms": 639
+  },
+  {
+   "word": "и",
+   "offset_ms": 2725,
+   "duration_ms": 125
+  },
+  {
+   "word": "исправляет",
+   "offset_ms": 2850,
+   "duration_ms": 625
+  },
+  {
+   "word": "ошибки",
+   "offset_ms": 3475,
+   "duration_ms": 667
+  }
+ ]
+}

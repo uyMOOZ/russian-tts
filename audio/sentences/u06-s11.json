@@ -1,0 +1,18 @@
+{
+ "id": "u06-s11",
+ "text": "Я тоже.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 333
+  },
+  {
+   "word": "тоже",
+   "offset_ms": 433,
+   "duration_ms": 597
+  }
+ ]
+}

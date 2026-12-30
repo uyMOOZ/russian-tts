@@ -1,0 +1,58 @@
+{
+ "id": "u05-s04",
+ "text": "Как Виктор говорит по-русски? — Я думаю, что он хорошо говорит.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Как",
+   "offset_ms": 100,
+   "duration_ms": 319
+  },
+  {
+   "word": "Виктор",
+   "offset_ms": 419,
+   "duration_ms": 444
+  },
+  {
+   "word": "говорит",
+   "offset_ms": 864,
+   "duration_ms": 458
+  },
+  {
+   "word": "по-русски",
+   "offset_ms": 1322,
+   "duration_ms": 722
+  },
+  {
+   "word": "Я",
+   "offset_ms": 3050,
+   "duration_ms": 361
+  },
+  {
+   "word": "думаю",
+   "offset_ms": 3411,
+   "duration_ms": 528
+  },
+  {
+   "word": "что",
+   "offset_ms": 4078,
+   "duration_ms": 250
+  },
+  {
+   "word": "он",
+   "offset_ms": 4328,
+   "duration_ms": 111
+  },
+  {
+   "word": "хорошо",
+   "offset_ms": 4439,
+   "duration_ms": 444
+  },
+  {
+   "word": "говорит",
+   "offset_ms": 4883,
+   "duration_ms": 667
+  }
+ ]
+}

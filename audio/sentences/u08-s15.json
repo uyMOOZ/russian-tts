@@ -1,0 +1,33 @@
+{
+ "id": "u08-s15",
+ "text": "Скажите, пожалуйста, сколько здесь человек?",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Скажите",
+   "offset_ms": 100,
+   "duration_ms": 847
+  },
+  {
+   "word": "пожалуйста",
+   "offset_ms": 1044,
+   "duration_ms": 750
+  },
+  {
+   "word": "сколько",
+   "offset_ms": 1906,
+   "duration_ms": 431
+  },
+  {
+   "word": "здесь",
+   "offset_ms": 2336,
+   "duration_ms": 333
+  },
+  {
+   "word": "человек",
+   "offset_ms": 2669,
+   "duration_ms": 806
+  }
+ ]
+}

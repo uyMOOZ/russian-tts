@@ -1,0 +1,13 @@
+{
+ "id": "pat5f",
+ "text": "айловна",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "айловна",
+   "offset_ms": 100,
+   "duration_ms": 875
+  }
+ ]
+}

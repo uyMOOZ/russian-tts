@@ -1,0 +1,78 @@
+{
+ "id": "u08-p01-s06",
+ "text": "На севере находятся крупные города Мурманск и Архангельск, на юге — Воронеж, Краснодар и Ростов-на-Дону.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "На",
+   "offset_ms": 100,
+   "duration_ms": 292
+  },
+  {
+   "word": "севере",
+   "offset_ms": 392,
+   "duration_ms": 389
+  },
+  {
+   "word": "находятся",
+   "offset_ms": 781,
+   "duration_ms": 569
+  },
+  {
+   "word": "крупные",
+   "offset_ms": 1350,
+   "duration_ms": 431
+  },
+  {
+   "word": "города",
+   "offset_ms": 1781,
+   "duration_ms": 375
+  },
+  {
+   "word": "Мурманск",
+   "offset_ms": 2156,
+   "duration_ms": 542
+  },
+  {
+   "word": "и",
+   "offset_ms": 2697,
+   "duration_ms": 125
+  },
+  {
+   "word": "Архангельск",
+   "offset_ms": 2822,
+   "duration_ms": 736
+  },
+  {
+   "word": "на",
+   "offset_ms": 3711,
+   "duration_ms": 181
+  },
+  {
+   "word": "юге",
+   "offset_ms": 3892,
+   "duration_ms": 431
+  },
+  {
+   "word": "Воронеж",
+   "offset_ms": 4475,
+   "duration_ms": 611
+  },
+  {
+   "word": "Краснодар",
+   "offset_ms": 5336,
+   "duration_ms": 736
+  },
+  {
+   "word": "и",
+   "offset_ms": 6072,
+   "duration_ms": 111
+  },
+  {
+   "word": "Ростов-на-Дону",
+   "offset_ms": 6183,
+   "duration_ms": 903
+  }
+ ]
+}

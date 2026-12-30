@@ -1,0 +1,38 @@
+{
+ "id": "u06-s06",
+ "text": "Он уже может немного читать по-русски.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Он",
+   "offset_ms": 100,
+   "duration_ms": 264
+  },
+  {
+   "word": "уже",
+   "offset_ms": 364,
+   "duration_ms": 222
+  },
+  {
+   "word": "может",
+   "offset_ms": 586,
+   "duration_ms": 347
+  },
+  {
+   "word": "немного",
+   "offset_ms": 933,
+   "duration_ms": 458
+  },
+  {
+   "word": "читать",
+   "offset_ms": 1392,
+   "duration_ms": 458
+  },
+  {
+   "word": "по-русски",
+   "offset_ms": 1850,
+   "duration_ms": 750
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "u03-s17",
+ "text": "Нет, я не студентка. Я аспирантка.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Нет",
+   "offset_ms": 100,
+   "duration_ms": 514
+  },
+  {
+   "word": "я",
+   "offset_ms": 864,
+   "duration_ms": 278
+  },
+  {
+   "word": "не",
+   "offset_ms": 1142,
+   "duration_ms": 111
+  },
+  {
+   "word": "студентка",
+   "offset_ms": 1253,
+   "duration_ms": 875
+  },
+  {
+   "word": "Я",
+   "offset_ms": 3092,
+   "duration_ms": 403
+  },
+  {
+   "word": "аспирантка",
+   "offset_ms": 3494,
+   "duration_ms": 1069
+  }
+ ]
+}

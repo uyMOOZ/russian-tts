@@ -1,0 +1,43 @@
+{
+ "id": "u05-p01-s09",
+ "text": "Алексей слушает музыку, а Андрей читает статью.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Алексей",
+   "offset_ms": 100,
+   "duration_ms": 597
+  },
+  {
+   "word": "слушает",
+   "offset_ms": 697,
+   "duration_ms": 514
+  },
+  {
+   "word": "музыку",
+   "offset_ms": 1211,
+   "duration_ms": 542
+  },
+  {
+   "word": "а",
+   "offset_ms": 2017,
+   "duration_ms": 167
+  },
+  {
+   "word": "Андрей",
+   "offset_ms": 2183,
+   "duration_ms": 444
+  },
+  {
+   "word": "читает",
+   "offset_ms": 2628,
+   "duration_ms": 472
+  },
+  {
+   "word": "статью",
+   "offset_ms": 3100,
+   "duration_ms": 639
+  }
+ ]
+}

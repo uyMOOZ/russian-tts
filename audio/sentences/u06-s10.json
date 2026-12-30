@@ -1,0 +1,28 @@
+{
+ "id": "u06-s10",
+ "text": "Очень рад вас видеть.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Очень",
+   "offset_ms": 100,
+   "duration_ms": 472
+  },
+  {
+   "word": "рад",
+   "offset_ms": 572,
+   "duration_ms": 278
+  },
+  {
+   "word": "вас",
+   "offset_ms": 850,
+   "duration_ms": 250
+  },
+  {
+   "word": "видеть",
+   "offset_ms": 1100,
+   "duration_ms": 611
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "u03-p02-s03",
+ "text": "Денис и Нина — студенты.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Денис",
+   "offset_ms": 100,
+   "duration_ms": 708
+  },
+  {
+   "word": "и",
+   "offset_ms": 808,
+   "duration_ms": 111
+  },
+  {
+   "word": "Нина",
+   "offset_ms": 919,
+   "duration_ms": 389
+  },
+  {
+   "word": "студенты",
+   "offset_ms": 1433,
+   "duration_ms": 861
+  }
+ ]
+}

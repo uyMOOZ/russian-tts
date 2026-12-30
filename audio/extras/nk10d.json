@@ -1,0 +1,13 @@
+{
+ "id": "nk10d",
+ "text": "Мариночка",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Мариночка",
+   "offset_ms": 100,
+   "duration_ms": 1083
+  }
+ ]
+}

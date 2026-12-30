@@ -1,0 +1,58 @@
+{
+ "id": "u07-p05-s10",
+ "text": "Я занимаюсь каждый день: утром в аудитории, а вечером дома.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 292
+  },
+  {
+   "word": "занимаюсь",
+   "offset_ms": 392,
+   "duration_ms": 569
+  },
+  {
+   "word": "каждый",
+   "offset_ms": 961,
+   "duration_ms": 403
+  },
+  {
+   "word": "день",
+   "offset_ms": 1364,
+   "duration_ms": 292
+  },
+  {
+   "word": "утром",
+   "offset_ms": 2142,
+   "duration_ms": 319
+  },
+  {
+   "word": "в",
+   "offset_ms": 2461,
+   "duration_ms": 42
+  },
+  {
+   "word": "аудитории",
+   "offset_ms": 2503,
+   "duration_ms": 792
+  },
+  {
+   "word": "а",
+   "offset_ms": 3531,
+   "duration_ms": 167
+  },
+  {
+   "word": "вечером",
+   "offset_ms": 3697,
+   "duration_ms": 458
+  },
+  {
+   "word": "дома",
+   "offset_ms": 4156,
+   "duration_ms": 528
+  }
+ ]
+}

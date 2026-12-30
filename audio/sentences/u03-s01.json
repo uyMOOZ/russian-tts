@@ -1,0 +1,43 @@
+{
+ "id": "u03-s01",
+ "text": "Я студент. Виктор и Андрей тоже студенты.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Я",
+   "offset_ms": 100,
+   "duration_ms": 319
+  },
+  {
+   "word": "студент",
+   "offset_ms": 419,
+   "duration_ms": 889
+  },
+  {
+   "word": "Виктор",
+   "offset_ms": 2328,
+   "duration_ms": 653
+  },
+  {
+   "word": "и",
+   "offset_ms": 2981,
+   "duration_ms": 167
+  },
+  {
+   "word": "Андрей",
+   "offset_ms": 3147,
+   "duration_ms": 417
+  },
+  {
+   "word": "тоже",
+   "offset_ms": 3564,
+   "duration_ms": 306
+  },
+  {
+   "word": "студенты",
+   "offset_ms": 3869,
+   "duration_ms": 764
+  }
+ ]
+}

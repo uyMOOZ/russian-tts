@@ -1,0 +1,43 @@
+{
+ "id": "u06-p03-s02",
+ "text": "Это мои друзья Андрей, Миша и Саша.",
+ "voice": "ru-RU-SvetlanaNeural",
+ "rate": "-10%",
+ "words": [
+  {
+   "word": "Это",
+   "offset_ms": 100,
+   "duration_ms": 319
+  },
+  {
+   "word": "мои",
+   "offset_ms": 419,
+   "duration_ms": 278
+  },
+  {
+   "word": "друзья",
+   "offset_ms": 697,
+   "duration_ms": 472
+  },
+  {
+   "word": "Андрей",
+   "offset_ms": 1169,
+   "duration_ms": 611
+  },
+  {
+   "word": "Миша",
+   "offset_ms": 1933,
+   "duration_ms": 556
+  },
+  {
+   "word": "и",
+   "offset_ms": 2489,
+   "duration_ms": 97
+  },
+  {
+   "word": "Саша",
+   "offset_ms": 2586,
+   "duration_ms": 708
+  }
+ ]
+}
